@@ -1,0 +1,283 @@
+{
+ "job_id": "2dcd6f0640f529233ae3891d8e7e5deb6566c93d19c2ce93909a6b733c023339",
+ "candidate": {
+  "id": "libreoffice",
+  "label": "LibreOffice headless",
+  "settings": "DOCX to txt; XLSX to CSV, all sheets; PPTX to PDF, then pdftotext"
+ },
+ "receipt": {
+  "schema_version": "loopdose.receipt/0.1",
+  "receipt_id": "980ee966-cb78-4b72-bd84-8001a75cc403",
+  "contract_fingerprint": "sha256:c2302c49313868fcf88e167a7a4b101ed60f414131a91c808ea80f54dd3a8d27",
+  "capability": {
+   "id": "libreoffice",
+   "version": "LibreOffice 24.2.7.2 420"
+  },
+  "unit": "document",
+  "verifier": "field_match",
+  "evidence_mode": "synthetic_benchmark",
+  "provenance": "self_reported",
+  "independent_status": "not_established",
+  "payment_status": "not_evaluated",
+  "date_utc": "2026-12-23",
+  "attempted": 20,
+  "retries": 0,
+  "accepted": 7,
+  "acceptance_rate": 0.35,
+  "meets_minimum": false,
+  "currency": "EUR",
+  "cost_components_micros": {
+   "provider": 0,
+   "compute": null,
+   "review": null,
+   "correction": 0,
+   "other": 0,
+   "setup": null
+  },
+  "full_cost_micros": null,
+  "cost_per_accepted_micros": null,
+  "latency_ms": 7817
+ },
+ "units": [
+  {
+   "id": "o01",
+   "tier": "docx",
+   "ms": 508,
+   "accepted": false,
+   "fields": {
+    "ref": false,
+    "date": true,
+    "total": true,
+    "owner": false
+   }
+  },
+  {
+   "id": "o02",
+   "tier": "docx",
+   "ms": 378,
+   "accepted": false,
+   "fields": {
+    "ref": false,
+    "date": true,
+    "total": true,
+    "owner": false
+   }
+  },
+  {
+   "id": "o03",
+   "tier": "docx",
+   "ms": 379,
+   "accepted": false,
+   "fields": {
+    "ref": false,
+    "date": true,
+    "total": true,
+    "owner": false
+   }
+  },
+  {
+   "id": "o04",
+   "tier": "docx",
+   "ms": 372,
+   "accepted": false,
+   "fields": {
+    "ref": false,
+    "date": true,
+    "total": true,
+    "owner": false
+   }
+  },
+  {
+   "id": "o05",
+   "tier": "docx",
+   "ms": 367,
+   "accepted": false,
+   "fields": {
+    "ref": false,
+    "date": true,
+    "total": true,
+    "owner": false
+   }
+  },
+  {
+   "id": "o06",
+   "tier": "docx",
+   "ms": 358,
+   "accepted": false,
+   "fields": {
+    "ref": false,
+    "date": true,
+    "total": true,
+    "owner": false
+   }
+  },
+  {
+   "id": "o07",
+   "tier": "docx",
+   "ms": 361,
+   "accepted": false,
+   "fields": {
+    "ref": false,
+    "date": true,
+    "total": true,
+    "owner": false
+   }
+  },
+  {
+   "id": "o08",
+   "tier": "xlsx",
+   "ms": 371,
+   "accepted": true,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "total": true,
+    "owner": true
+   }
+  },
+  {
+   "id": "o09",
+   "tier": "xlsx",
+   "ms": 332,
+   "accepted": true,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "total": true,
+    "owner": true
+   }
+  },
+  {
+   "id": "o10",
+   "tier": "xlsx",
+   "ms": 330,
+   "accepted": true,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "total": true,
+    "owner": true
+   }
+  },
+  {
+   "id": "o11",
+   "tier": "xlsx",
+   "ms": 329,
+   "accepted": true,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "total": true,
+    "owner": true
+   }
+  },
+  {
+   "id": "o12",
+   "tier": "xlsx",
+   "ms": 328,
+   "accepted": true,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "total": true,
+    "owner": true
+   }
+  },
+  {
+   "id": "o13",
+   "tier": "xlsx",
+   "ms": 331,
+   "accepted": true,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "total": true,
+    "owner": true
+   }
+  },
+  {
+   "id": "o14",
+   "tier": "xlsx",
+   "ms": 328,
+   "accepted": true,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "total": true,
+    "owner": true
+   }
+  },
+  {
+   "id": "o15",
+   "tier": "pptx",
+   "ms": 498,
+   "accepted": false,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "total": true,
+    "owner": false
+   }
+  },
+  {
+   "id": "o16",
+   "tier": "pptx",
+   "ms": 445,
+   "accepted": false,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "total": true,
+    "owner": false
+   }
+  },
+  {
+   "id": "o17",
+   "tier": "pptx",
+   "ms": 445,
+   "accepted": false,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "total": true,
+    "owner": false
+   }
+  },
+  {
+   "id": "o18",
+   "tier": "pptx",
+   "ms": 459,
+   "accepted": false,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "total": true,
+    "owner": false
+   }
+  },
+  {
+   "id": "o19",
+   "tier": "pptx",
+   "ms": 449,
+   "accepted": false,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "total": true,
+    "owner": false
+   }
+  },
+  {
+   "id": "o20",
+   "tier": "pptx",
+   "ms": 449,
+   "accepted": false,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "total": true,
+    "owner": false
+   }
+  }
+ ]
+}

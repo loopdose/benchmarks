@@ -1,0 +1,3 @@
+{"title": "Tables from PDF: ruled and borderless tables",
+ "method": "20 frozen synthetic PDF order tables (8 with ruling lines, 8 without lines, 4 ruled with wrapped text), 5 columns by 6 rows each. Every candidate's output goes through the same clean-up (largest table, whitespace collapsed, empty rows and columns and single-cell rows removed), which never sees the reference. Accepted only if all 30 cells match after text normalisation. Measured by Claude.",
+ "limits": "One simple layout per tier; real documents vary more. Each tool ran with defaults or one documented mode; tuning per document (areas, column positions) can raise scores and is not measured. Times are wall time on one test machine. Provider fees are €0; compute is not converted to euros."}

@@ -1,0 +1,228 @@
+{
+ "dataset": "loopdose-invoices-pdf-v1",
+ "synthetic": true,
+ "origin": "Frozen PDF fixtures from the Codex benchmark engine candidate v0.1 (23 Dec 2026), reused unchanged.",
+ "note": "Invented invoices: digital, scanned and hybrid PDFs. No real documents.",
+ "items": [
+  {
+   "id": "d01",
+   "tier": "digital",
+   "file": "fixtures/D01.pdf",
+   "sha256": "72a2df3832f1178ed237623d64055eb13a2c77cad8732519725b282965429b27",
+   "reference": {
+    "ref": "INV-536679",
+    "date": "2026-02-09",
+    "amount": "4411.69"
+   }
+  },
+  {
+   "id": "d02",
+   "tier": "digital",
+   "file": "fixtures/D02.pdf",
+   "sha256": "09d2840948f4144399fed06aa8a8d2722b954eed5ecde46769df473deed9ac47",
+   "reference": {
+    "ref": "INV-637689",
+    "date": "2026-11-08",
+    "amount": "5118.30"
+   }
+  },
+  {
+   "id": "d03",
+   "tier": "digital",
+   "file": "fixtures/D03.pdf",
+   "sha256": "2b3c7a5cd76cf6fda9c2292b4159a37202b6497662b7b2f979e99235e27287ec",
+   "reference": {
+    "ref": "INV-871652",
+    "date": "2026-12-25",
+    "amount": "8511.77"
+   }
+  },
+  {
+   "id": "d04",
+   "tier": "digital",
+   "file": "fixtures/D04.pdf",
+   "sha256": "88d26fed77d6a21054dc3db1739ab38cded7470b4eb6ad0c79a85ce2140c8493",
+   "reference": {
+    "ref": "INV-103708",
+    "date": "2026-11-22",
+    "amount": "9640.91"
+   }
+  },
+  {
+   "id": "d05",
+   "tier": "digital",
+   "file": "fixtures/D05.pdf",
+   "sha256": "7e7296d3a5874d3df3a82509cdc920a5340a25129cb52ca00c3350abdbef4037",
+   "reference": {
+    "ref": "INV-270509",
+    "date": "2026-07-28",
+    "amount": "1516.64"
+   }
+  },
+  {
+   "id": "d06",
+   "tier": "digital",
+   "file": "fixtures/D06.pdf",
+   "sha256": "081bd130b0b2c3948ed30735c17ecc9f3d25f14afb928c02c4c789b89eb73391",
+   "reference": {
+    "ref": "INV-924125",
+    "date": "2026-06-23",
+    "amount": "6252.91"
+   }
+  },
+  {
+   "id": "d07",
+   "tier": "digital",
+   "file": "fixtures/D07.pdf",
+   "sha256": "f2a1ea24220acdd021a0931130c828c6a2303faa7ffc4b5e41e9d9b2e287b42a",
+   "reference": {
+    "ref": "INV-349444",
+    "date": "2026-12-22",
+    "amount": "8986.09"
+   }
+  },
+  {
+   "id": "d08",
+   "tier": "digital",
+   "file": "fixtures/D08.pdf",
+   "sha256": "1da2aa51853e3746594213c81388ead1c6f482f46ae87988482a420236bd0afe",
+   "reference": {
+    "ref": "INV-660463",
+    "date": "2026-08-02",
+    "amount": "7369.18"
+   }
+  },
+  {
+   "id": "d09",
+   "tier": "scan",
+   "file": "fixtures/D09.pdf",
+   "sha256": "36f811241c66169b9ebbb46cb11fb426c0c41047660778c749c8691b54e31eb0",
+   "reference": {
+    "ref": "INV-212879",
+    "date": "2026-05-28",
+    "amount": "5254.73"
+   }
+  },
+  {
+   "id": "d10",
+   "tier": "scan",
+   "file": "fixtures/D10.pdf",
+   "sha256": "61b8342c8464ff7f7d2191a29d24f26ba062fb654732add7d6b06b2b59e9247a",
+   "reference": {
+    "ref": "INV-493652",
+    "date": "2026-10-23",
+    "amount": "7320.24"
+   }
+  },
+  {
+   "id": "d11",
+   "tier": "scan",
+   "file": "fixtures/D11.pdf",
+   "sha256": "8d6d2c911f3e8aacb75dc6e853b364ef14fe8734a94568619176b1123a82289e",
+   "reference": {
+    "ref": "INV-652631",
+    "date": "2026-10-12",
+    "amount": "6446.41"
+   }
+  },
+  {
+   "id": "d12",
+   "tier": "scan",
+   "file": "fixtures/D12.pdf",
+   "sha256": "2337cda42890279e1ce0b0347b725d0ad97b8f270da820d0c5b9c88aa04b6b5b",
+   "reference": {
+    "ref": "INV-577738",
+    "date": "2026-02-02",
+    "amount": "5958.66"
+   }
+  },
+  {
+   "id": "d13",
+   "tier": "scan",
+   "file": "fixtures/D13.pdf",
+   "sha256": "046d1470d4bc3e36fb8da751d2c0441b4138c9ff38a1080f0b274d344b4f9590",
+   "reference": {
+    "ref": "INV-571101",
+    "date": "2026-09-21",
+    "amount": "7964.36"
+   }
+  },
+  {
+   "id": "d14",
+   "tier": "scan",
+   "file": "fixtures/D14.pdf",
+   "sha256": "2c344cd4e9d6f82619a8071d7ffc5dd0f23dee50a77e0741c2929eba8109b50b",
+   "reference": {
+    "ref": "INV-161523",
+    "date": "2026-11-21",
+    "amount": "504.57"
+   }
+  },
+  {
+   "id": "d15",
+   "tier": "scan",
+   "file": "fixtures/D15.pdf",
+   "sha256": "31a440554a7aca43f868a1489d560488d88262016449cca6a82a75ee35ae2b5a",
+   "reference": {
+    "ref": "INV-998132",
+    "date": "2026-04-21",
+    "amount": "1167.85"
+   }
+  },
+  {
+   "id": "d16",
+   "tier": "scan",
+   "file": "fixtures/D16.pdf",
+   "sha256": "352057cfca42ccfd38da5edc39203e71f1ed597ae605460037e3f1370f301b1b",
+   "reference": {
+    "ref": "INV-348208",
+    "date": "2026-08-26",
+    "amount": "6481.12"
+   }
+  },
+  {
+   "id": "d17",
+   "tier": "hybrid",
+   "file": "fixtures/D17.pdf",
+   "sha256": "6591faa81e7cee5d76bdd31ebea7b9b6abf29e4f4697d698165733be5389cd42",
+   "reference": {
+    "ref": "INV-767640",
+    "date": "2026-11-06",
+    "amount": "7268.84"
+   }
+  },
+  {
+   "id": "d18",
+   "tier": "hybrid",
+   "file": "fixtures/D18.pdf",
+   "sha256": "0debecd0f07d11b7721f91531c3b1e434ba37e1ead5d81afcd19b6d8463cfdc3",
+   "reference": {
+    "ref": "INV-777995",
+    "date": "2026-03-05",
+    "amount": "6371.84"
+   }
+  },
+  {
+   "id": "d19",
+   "tier": "hybrid",
+   "file": "fixtures/D19.pdf",
+   "sha256": "f2c8db41bb30b69c567b65789e4dd8f3bd612de8a0cb962171dbbdd87a86ae33",
+   "reference": {
+    "ref": "INV-420863",
+    "date": "2026-05-04",
+    "amount": "907.54"
+   }
+  },
+  {
+   "id": "d20",
+   "tier": "hybrid",
+   "file": "fixtures/D20.pdf",
+   "sha256": "121d6d32cdae66b6afcbab6fc71372440ac9154a12d360debf763a1ab9c7add8",
+   "reference": {
+    "ref": "INV-948151",
+    "date": "2026-09-20",
+    "amount": "4865.31"
+   }
+  }
+ ]
+}

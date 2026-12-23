@@ -1,0 +1,43 @@
+{
+ "cycle": "2026-12-23",
+ "tools": {
+  "markitdown": "0.1.7",
+  "pandoc": "pandoc 3.1.3",
+  "libreoffice": "LibreOffice 24.2.7.2 420",
+  "python": "3.13.18",
+  "platform": "Linux-x86_64"
+ },
+ "contract_fingerprint": "sha256:c2302c49313868fcf88e167a7a4b101ed60f414131a91c808ea80f54dd3a8d27",
+ "candidates": [
+  {
+   "id": "markitdown",
+   "label": "MarkItDown",
+   "settings": "MarkItDown().convert() defaults",
+   "accepted": 13,
+   "attempted": 20,
+   "seconds": 2.37,
+   "meets_minimum": false,
+   "job_id": "733c254236e06e9c1cf4e363f39bfd574c479b7ec77dd2b45793e35458587edb"
+  },
+  {
+   "id": "pandoc-conversion",
+   "label": "Pandoc",
+   "settings": "pandoc -t plain (reads DOCX; no XLSX/PPTX reader in 3.1)",
+   "accepted": 0,
+   "attempted": 20,
+   "seconds": 1.07,
+   "meets_minimum": false,
+   "job_id": "79ef74bf3b5bec2b53b8f49ac188520c027701cb2750b3c76971fc77cb4e9619"
+  },
+  {
+   "id": "libreoffice",
+   "label": "LibreOffice headless",
+   "settings": "DOCX to txt; XLSX to CSV, all sheets; PPTX to PDF, then pdftotext",
+   "accepted": 7,
+   "attempted": 20,
+   "seconds": 7.82,
+   "meets_minimum": false,
+   "job_id": "2dcd6f0640f529233ae3891d8e7e5deb6566c93d19c2ce93909a6b733c023339"
+  }
+ ]
+}

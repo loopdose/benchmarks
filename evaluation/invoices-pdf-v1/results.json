@@ -1,0 +1,53 @@
+{
+ "cycle": "2026-12-23",
+ "tools": {
+  "pdftotext": "pdftotext version 24.02.0",
+  "tesseract": "tesseract 5.3.4"
+ },
+ "contract_fingerprint": "sha256:f1d204ea99a092ac68f78232b5255b5e16b5f01564add292bbc4cafa96067487",
+ "candidates": [
+  {
+   "id": "poppler-pdftotext",
+   "label": "Poppler pdftotext",
+   "chain": [
+    "pdf_text"
+   ],
+   "accepted": 8,
+   "attempted": 20,
+   "retries": 0,
+   "seconds": 0.23,
+   "meets_minimum": false,
+   "job_id": "7b30238cbbe8ae2a40cae759231d58b866378421f4ec85a57d86a756de7e681f",
+   "reused": true
+  },
+  {
+   "id": "tesseract-ocr",
+   "label": "Tesseract OCR",
+   "chain": [
+    "ocr"
+   ],
+   "accepted": 20,
+   "attempted": 20,
+   "retries": 0,
+   "seconds": 8.22,
+   "meets_minimum": true,
+   "job_id": "0e88139966bc3d5728de6880914143716f7fec8c2dd540cd527077561d98482b",
+   "reused": true
+  },
+  {
+   "id": "strategy-text-then-ocr",
+   "label": "Text first, OCR fallback (strategy using both)",
+   "chain": [
+    "pdf_text",
+    "ocr"
+   ],
+   "accepted": 20,
+   "attempted": 20,
+   "retries": 12,
+   "seconds": 5.31,
+   "meets_minimum": true,
+   "job_id": "2fe6c0d57d21cb5d01ed0e3ecab0d40b001e18522da5f4629d5b7ed167e8e94a",
+   "reused": true
+  }
+ ]
+}

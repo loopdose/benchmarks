@@ -1,0 +1,33 @@
+{
+ "task": "Convert a Word, Excel or PowerPoint file to text an agent can read, keeping reference, date, total and owner",
+ "unit": "document",
+ "acceptance": {
+  "verifier": "field_match",
+  "fields": [
+   {
+    "name": "ref",
+    "type": "id"
+   },
+   {
+    "name": "date",
+    "type": "date"
+   },
+   {
+    "name": "total",
+    "type": "number",
+    "tolerance": 0
+   },
+   {
+    "name": "owner",
+    "type": "text"
+   }
+  ],
+  "min_acceptance_rate": 0.9
+ },
+ "volume": 20,
+ "rights": {
+  "data_retention": "none",
+  "training_use": "forbidden"
+ },
+ "evidence_required": "measured_execution"
+}

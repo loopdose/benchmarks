@@ -1,0 +1,348 @@
+{
+ "job_id": "2fe6c0d57d21cb5d01ed0e3ecab0d40b001e18522da5f4629d5b7ed167e8e94a",
+ "identity": {
+  "contract": "sha256:f1d204ea99a092ac68f78232b5255b5e16b5f01564add292bbc4cafa96067487",
+  "dataset": "1f93a24b2f97d6e4f7f3184acfb02b0a96a88387c9112bc5b75631dd71be7baf",
+  "candidate": {
+   "id": "strategy-text-then-ocr",
+   "label": "Text first, OCR fallback (strategy using both)",
+   "chain": [
+    "pdf_text",
+    "ocr"
+   ]
+  },
+  "tools": {
+   "pdftotext": "pdftotext version 24.02.0",
+   "tesseract": "tesseract 5.3.4"
+  },
+  "code": "1daf7019f143d48c7fcca53f4be18ba11e4b8e331db4098527fec33207c1bc5f",
+  "cycle": "2026-12-23"
+ },
+ "receipt": {
+  "schema_version": "loopdose.receipt/0.1",
+  "receipt_id": "45fc57df-b29f-45f0-9af0-d8d078524ca6",
+  "contract_fingerprint": "sha256:f1d204ea99a092ac68f78232b5255b5e16b5f01564add292bbc4cafa96067487",
+  "capability": {
+   "id": "strategy-text-then-ocr",
+   "version": "local"
+  },
+  "unit": "invoice",
+  "verifier": "field_match",
+  "evidence_mode": "synthetic_benchmark",
+  "provenance": "self_reported",
+  "independent_status": "not_established",
+  "payment_status": "not_evaluated",
+  "date_utc": "2026-12-23",
+  "attempted": 20,
+  "retries": 12,
+  "accepted": 20,
+  "acceptance_rate": 1.0,
+  "meets_minimum": true,
+  "currency": "EUR",
+  "cost_components_micros": {
+   "provider": 0,
+   "compute": null,
+   "review": 0,
+   "correction": 0,
+   "other": 0,
+   "setup": null
+  },
+  "full_cost_micros": null,
+  "cost_per_accepted_micros": null,
+  "latency_ms": 5314
+ },
+ "units": [
+  {
+   "id": "d01",
+   "tier": "digital",
+   "route": [
+    "pdf_text"
+   ],
+   "ms": 10,
+   "accepted": true,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "amount": true
+   }
+  },
+  {
+   "id": "d02",
+   "tier": "digital",
+   "route": [
+    "pdf_text"
+   ],
+   "ms": 10,
+   "accepted": true,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "amount": true
+   }
+  },
+  {
+   "id": "d03",
+   "tier": "digital",
+   "route": [
+    "pdf_text"
+   ],
+   "ms": 8,
+   "accepted": true,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "amount": true
+   }
+  },
+  {
+   "id": "d04",
+   "tier": "digital",
+   "route": [
+    "pdf_text"
+   ],
+   "ms": 7,
+   "accepted": true,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "amount": true
+   }
+  },
+  {
+   "id": "d05",
+   "tier": "digital",
+   "route": [
+    "pdf_text"
+   ],
+   "ms": 8,
+   "accepted": true,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "amount": true
+   }
+  },
+  {
+   "id": "d06",
+   "tier": "digital",
+   "route": [
+    "pdf_text"
+   ],
+   "ms": 7,
+   "accepted": true,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "amount": true
+   }
+  },
+  {
+   "id": "d07",
+   "tier": "digital",
+   "route": [
+    "pdf_text"
+   ],
+   "ms": 7,
+   "accepted": true,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "amount": true
+   }
+  },
+  {
+   "id": "d08",
+   "tier": "digital",
+   "route": [
+    "pdf_text"
+   ],
+   "ms": 7,
+   "accepted": true,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "amount": true
+   }
+  },
+  {
+   "id": "d09",
+   "tier": "scan",
+   "route": [
+    "pdf_text",
+    "ocr"
+   ],
+   "ms": 363,
+   "accepted": true,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "amount": true
+   }
+  },
+  {
+   "id": "d10",
+   "tier": "scan",
+   "route": [
+    "pdf_text",
+    "ocr"
+   ],
+   "ms": 351,
+   "accepted": true,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "amount": true
+   }
+  },
+  {
+   "id": "d11",
+   "tier": "scan",
+   "route": [
+    "pdf_text",
+    "ocr"
+   ],
+   "ms": 354,
+   "accepted": true,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "amount": true
+   }
+  },
+  {
+   "id": "d12",
+   "tier": "scan",
+   "route": [
+    "pdf_text",
+    "ocr"
+   ],
+   "ms": 354,
+   "accepted": true,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "amount": true
+   }
+  },
+  {
+   "id": "d13",
+   "tier": "scan",
+   "route": [
+    "pdf_text",
+    "ocr"
+   ],
+   "ms": 365,
+   "accepted": true,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "amount": true
+   }
+  },
+  {
+   "id": "d14",
+   "tier": "scan",
+   "route": [
+    "pdf_text",
+    "ocr"
+   ],
+   "ms": 377,
+   "accepted": true,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "amount": true
+   }
+  },
+  {
+   "id": "d15",
+   "tier": "scan",
+   "route": [
+    "pdf_text",
+    "ocr"
+   ],
+   "ms": 436,
+   "accepted": true,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "amount": true
+   }
+  },
+  {
+   "id": "d16",
+   "tier": "scan",
+   "route": [
+    "pdf_text",
+    "ocr"
+   ],
+   "ms": 494,
+   "accepted": true,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "amount": true
+   }
+  },
+  {
+   "id": "d17",
+   "tier": "hybrid",
+   "route": [
+    "pdf_text",
+    "ocr"
+   ],
+   "ms": 534,
+   "accepted": true,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "amount": true
+   }
+  },
+  {
+   "id": "d18",
+   "tier": "hybrid",
+   "route": [
+    "pdf_text",
+    "ocr"
+   ],
+   "ms": 513,
+   "accepted": true,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "amount": true
+   }
+  },
+  {
+   "id": "d19",
+   "tier": "hybrid",
+   "route": [
+    "pdf_text",
+    "ocr"
+   ],
+   "ms": 561,
+   "accepted": true,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "amount": true
+   }
+  },
+  {
+   "id": "d20",
+   "tier": "hybrid",
+   "route": [
+    "pdf_text",
+    "ocr"
+   ],
+   "ms": 548,
+   "accepted": true,
+   "fields": {
+    "ref": true,
+    "date": true,
+    "amount": true
+   }
+  }
+ ]
+}

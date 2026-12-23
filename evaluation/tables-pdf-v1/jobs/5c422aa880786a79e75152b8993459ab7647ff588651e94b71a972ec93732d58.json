@@ -1,0 +1,184 @@
+{
+ "job_id": "5c422aa880786a79e75152b8993459ab7647ff588651e94b71a972ec93732d58",
+ "candidate": {
+  "id": "camelot",
+  "label": "Camelot stream",
+  "adapter": "camelot-stream",
+  "settings": "flavor=stream"
+ },
+ "receipt": {
+  "schema_version": "loopdose.receipt/0.1",
+  "receipt_id": "b193883e-471d-4acf-aac8-649a2645db41",
+  "contract_fingerprint": "sha256:872c4b2e234de74a076045efa9a4e5ecdccbe2e757e78f824834b7ee06d934fe",
+  "capability": {
+   "id": "camelot",
+   "version": "camelot-stream 1.0.9"
+  },
+  "unit": "document",
+  "verifier": "field_match",
+  "evidence_mode": "synthetic_benchmark",
+  "provenance": "self_reported",
+  "independent_status": "not_established",
+  "payment_status": "not_evaluated",
+  "date_utc": "2026-12-23",
+  "attempted": 20,
+  "retries": 0,
+  "accepted": 0,
+  "acceptance_rate": 0,
+  "meets_minimum": false,
+  "currency": "EUR",
+  "cost_components_micros": {
+   "provider": 0,
+   "compute": null,
+   "review": null,
+   "correction": 0,
+   "other": 0,
+   "setup": null
+  },
+  "full_cost_micros": null,
+  "cost_per_accepted_micros": null,
+  "latency_ms": 174
+ },
+ "units": [
+  {
+   "id": "t01",
+   "tier": "ruled",
+   "ms": 10,
+   "accepted": false,
+   "fields_matched": 13
+  },
+  {
+   "id": "t02",
+   "tier": "ruled",
+   "ms": 9,
+   "accepted": false,
+   "fields_matched": 13
+  },
+  {
+   "id": "t03",
+   "tier": "ruled",
+   "ms": 9,
+   "accepted": false,
+   "fields_matched": 13
+  },
+  {
+   "id": "t04",
+   "tier": "ruled",
+   "ms": 9,
+   "accepted": false,
+   "fields_matched": 13
+  },
+  {
+   "id": "t05",
+   "tier": "ruled",
+   "ms": 8,
+   "accepted": false,
+   "fields_matched": 13
+  },
+  {
+   "id": "t06",
+   "tier": "ruled",
+   "ms": 8,
+   "accepted": false,
+   "fields_matched": 13
+  },
+  {
+   "id": "t07",
+   "tier": "ruled",
+   "ms": 9,
+   "accepted": false,
+   "fields_matched": 13
+  },
+  {
+   "id": "t08",
+   "tier": "ruled",
+   "ms": 8,
+   "accepted": false,
+   "fields_matched": 13
+  },
+  {
+   "id": "t09",
+   "tier": "unruled",
+   "ms": 8,
+   "accepted": false,
+   "fields_matched": 13
+  },
+  {
+   "id": "t10",
+   "tier": "unruled",
+   "ms": 8,
+   "accepted": false,
+   "fields_matched": 13
+  },
+  {
+   "id": "t11",
+   "tier": "unruled",
+   "ms": 8,
+   "accepted": false,
+   "fields_matched": 13
+  },
+  {
+   "id": "t12",
+   "tier": "unruled",
+   "ms": 8,
+   "accepted": false,
+   "fields_matched": 13
+  },
+  {
+   "id": "t13",
+   "tier": "unruled",
+   "ms": 8,
+   "accepted": false,
+   "fields_matched": 13
+  },
+  {
+   "id": "t14",
+   "tier": "unruled",
+   "ms": 8,
+   "accepted": false,
+   "fields_matched": 13
+  },
+  {
+   "id": "t15",
+   "tier": "unruled",
+   "ms": 8,
+   "accepted": false,
+   "fields_matched": 13
+  },
+  {
+   "id": "t16",
+   "tier": "unruled",
+   "ms": 8,
+   "accepted": false,
+   "fields_matched": 13
+  },
+  {
+   "id": "t17",
+   "tier": "multiline",
+   "ms": 10,
+   "accepted": false,
+   "fields_matched": 8
+  },
+  {
+   "id": "t18",
+   "tier": "multiline",
+   "ms": 10,
+   "accepted": false,
+   "fields_matched": 8
+  },
+  {
+   "id": "t19",
+   "tier": "multiline",
+   "ms": 10,
+   "accepted": false,
+   "fields_matched": 8
+  },
+  {
+   "id": "t20",
+   "tier": "multiline",
+   "ms": 10,
+   "accepted": false,
+   "fields_matched": 8
+  }
+ ]
+}

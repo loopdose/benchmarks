@@ -1,0 +1,283 @@
+{
+ "job_id": "79ef74bf3b5bec2b53b8f49ac188520c027701cb2750b3c76971fc77cb4e9619",
+ "candidate": {
+  "id": "pandoc-conversion",
+  "label": "Pandoc",
+  "settings": "pandoc -t plain (reads DOCX; no XLSX/PPTX reader in 3.1)"
+ },
+ "receipt": {
+  "schema_version": "loopdose.receipt/0.1",
+  "receipt_id": "c160dfd0-1a8f-4f66-a200-4ddc40a4db86",
+  "contract_fingerprint": "sha256:c2302c49313868fcf88e167a7a4b101ed60f414131a91c808ea80f54dd3a8d27",
+  "capability": {
+   "id": "pandoc-conversion",
+   "version": "pandoc 3.1.3"
+  },
+  "unit": "document",
+  "verifier": "field_match",
+  "evidence_mode": "synthetic_benchmark",
+  "provenance": "self_reported",
+  "independent_status": "not_established",
+  "payment_status": "not_evaluated",
+  "date_utc": "2026-12-23",
+  "attempted": 20,
+  "retries": 0,
+  "accepted": 0,
+  "acceptance_rate": 0,
+  "meets_minimum": false,
+  "currency": "EUR",
+  "cost_components_micros": {
+   "provider": 0,
+   "compute": null,
+   "review": null,
+   "correction": 0,
+   "other": 0,
+   "setup": null
+  },
+  "full_cost_micros": null,
+  "cost_per_accepted_micros": null,
+  "latency_ms": 1070
+ },
+ "units": [
+  {
+   "id": "o01",
+   "tier": "docx",
+   "ms": 284,
+   "accepted": false,
+   "fields": {
+    "ref": false,
+    "date": true,
+    "total": true,
+    "owner": false
+   }
+  },
+  {
+   "id": "o02",
+   "tier": "docx",
+   "ms": 107,
+   "accepted": false,
+   "fields": {
+    "ref": false,
+    "date": true,
+    "total": true,
+    "owner": false
+   }
+  },
+  {
+   "id": "o03",
+   "tier": "docx",
+   "ms": 104,
+   "accepted": false,
+   "fields": {
+    "ref": false,
+    "date": true,
+    "total": true,
+    "owner": false
+   }
+  },
+  {
+   "id": "o04",
+   "tier": "docx",
+   "ms": 104,
+   "accepted": false,
+   "fields": {
+    "ref": false,
+    "date": true,
+    "total": true,
+    "owner": false
+   }
+  },
+  {
+   "id": "o05",
+   "tier": "docx",
+   "ms": 104,
+   "accepted": false,
+   "fields": {
+    "ref": false,
+    "date": true,
+    "total": true,
+    "owner": false
+   }
+  },
+  {
+   "id": "o06",
+   "tier": "docx",
+   "ms": 104,
+   "accepted": false,
+   "fields": {
+    "ref": false,
+    "date": true,
+    "total": true,
+    "owner": false
+   }
+  },
+  {
+   "id": "o07",
+   "tier": "docx",
+   "ms": 104,
+   "accepted": false,
+   "fields": {
+    "ref": false,
+    "date": true,
+    "total": true,
+    "owner": false
+   }
+  },
+  {
+   "id": "o08",
+   "tier": "xlsx",
+   "ms": 13,
+   "accepted": false,
+   "fields": {
+    "ref": false,
+    "date": false,
+    "total": false,
+    "owner": false
+   }
+  },
+  {
+   "id": "o09",
+   "tier": "xlsx",
+   "ms": 12,
+   "accepted": false,
+   "fields": {
+    "ref": false,
+    "date": false,
+    "total": false,
+    "owner": false
+   }
+  },
+  {
+   "id": "o10",
+   "tier": "xlsx",
+   "ms": 13,
+   "accepted": false,
+   "fields": {
+    "ref": false,
+    "date": false,
+    "total": false,
+    "owner": false
+   }
+  },
+  {
+   "id": "o11",
+   "tier": "xlsx",
+   "ms": 12,
+   "accepted": false,
+   "fields": {
+    "ref": false,
+    "date": false,
+    "total": false,
+    "owner": false
+   }
+  },
+  {
+   "id": "o12",
+   "tier": "xlsx",
+   "ms": 13,
+   "accepted": false,
+   "fields": {
+    "ref": false,
+    "date": false,
+    "total": false,
+    "owner": false
+   }
+  },
+  {
+   "id": "o13",
+   "tier": "xlsx",
+   "ms": 12,
+   "accepted": false,
+   "fields": {
+    "ref": false,
+    "date": false,
+    "total": false,
+    "owner": false
+   }
+  },
+  {
+   "id": "o14",
+   "tier": "xlsx",
+   "ms": 12,
+   "accepted": false,
+   "fields": {
+    "ref": false,
+    "date": false,
+    "total": false,
+    "owner": false
+   }
+  },
+  {
+   "id": "o15",
+   "tier": "pptx",
+   "ms": 12,
+   "accepted": false,
+   "fields": {
+    "ref": false,
+    "date": false,
+    "total": false,
+    "owner": false
+   }
+  },
+  {
+   "id": "o16",
+   "tier": "pptx",
+   "ms": 12,
+   "accepted": false,
+   "fields": {
+    "ref": false,
+    "date": false,
+    "total": false,
+    "owner": false
+   }
+  },
+  {
+   "id": "o17",
+   "tier": "pptx",
+   "ms": 12,
+   "accepted": false,
+   "fields": {
+    "ref": false,
+    "date": false,
+    "total": false,
+    "owner": false
+   }
+  },
+  {
+   "id": "o18",
+   "tier": "pptx",
+   "ms": 12,
+   "accepted": false,
+   "fields": {
+    "ref": false,
+    "date": false,
+    "total": false,
+    "owner": false
+   }
+  },
+  {
+   "id": "o19",
+   "tier": "pptx",
+   "ms": 12,
+   "accepted": false,
+   "fields": {
+    "ref": false,
+    "date": false,
+    "total": false,
+    "owner": false
+   }
+  },
+  {
+   "id": "o20",
+   "tier": "pptx",
+   "ms": 12,
+   "accepted": false,
+   "fields": {
+    "ref": false,
+    "date": false,
+    "total": false,
+    "owner": false
+   }
+  }
+ ]
+}

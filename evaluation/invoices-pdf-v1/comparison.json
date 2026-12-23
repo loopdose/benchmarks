@@ -1,0 +1,290 @@
+{
+ "id": "invoices-pdf-v1",
+ "title": "Invoice fields from PDF: text layer, OCR, or both",
+ "dataset": {
+  "name": "loopdose-invoices-pdf-v1",
+  "units": 20,
+  "synthetic": true,
+  "tiers": [
+   "digital",
+   "scan",
+   "hybrid"
+  ],
+  "source": "evaluation/invoices-pdf-v1"
+ },
+ "contract": {
+  "task": "Extract invoice reference, date and gross total from a PDF invoice",
+  "unit": "invoice",
+  "acceptance": {
+   "verifier": "field_match",
+   "fields": [
+    {
+     "name": "ref",
+     "type": "id"
+    },
+    {
+     "name": "date",
+     "type": "date"
+    },
+    {
+     "name": "amount",
+     "type": "number",
+     "tolerance": 0
+    }
+   ],
+   "min_acceptance_rate": 0.9
+  },
+  "volume": 20,
+  "rights": {
+   "data_retention": "none",
+   "training_use": "forbidden"
+  },
+  "evidence_required": "measured_execution"
+ },
+ "method": "20 frozen synthetic PDF invoices. Each candidate runs the same shared parser; the strategy tries the text layer first and falls back to OCR only when fields are missing (it never looks at the reference). Verified with field_match: reference, date and amount must all match. First measured by Codex, then re-run independently by Claude on another machine with the same counts.",
+ "limits": "One simple template; real invoices vary more. The text layer cannot read scanned pages, so its score depends on the share of digital PDFs (8 of 20 here). Times are summed wall time on a test machine, not money. Provider fees are \u20ac0; compute is not converted to euros, so the full cost per accepted result is not measured.",
+ "published_at": "2026-12-23",
+ "candidates": [
+  {
+   "capability_id": "poppler-pdftotext",
+   "status": "measured",
+   "label": "Poppler pdftotext",
+   "chain": [
+    "pdf_text"
+   ],
+   "engine": "pdftotext version 24.02.0",
+   "settings": "pdftotext -layout; OCR: pdftoppm 180 dpi, tesseract -l eng --psm 6; one shared parser",
+   "run_at": "2026-12-23",
+   "attempted": 20,
+   "accepted": 8,
+   "retries": 0,
+   "acceptance_rate": 0.4,
+   "meets_minimum": false,
+   "by_tier": {
+    "digital": {
+     "attempted": 8,
+     "accepted": 8
+    },
+    "scan": {
+     "attempted": 8,
+     "accepted": 0
+    },
+    "hybrid": {
+     "attempted": 4,
+     "accepted": 0
+    }
+   },
+   "field_match_rate": {
+    "ref": 0.4,
+    "date": 0.4,
+    "amount": 0.4
+   },
+   "provider_fees": {
+    "amount": 0,
+    "currency": "EUR"
+   },
+   "cost_per_accepted_result": {
+    "amount": 0,
+    "currency": "EUR",
+    "basis": "provider fees only"
+   },
+   "compute_seconds": 0.23,
+   "compute_seconds_per_accepted": 0.029,
+   "evidence_level": "measured_execution",
+   "receipt": {
+    "schema_version": "loopdose.receipt/0.1",
+    "receipt_id": "f63743ef-c66f-47f8-9252-8e3311881bf4",
+    "contract_fingerprint": "sha256:f1d204ea99a092ac68f78232b5255b5e16b5f01564add292bbc4cafa96067487",
+    "capability": {
+     "id": "poppler-pdftotext",
+     "version": "local"
+    },
+    "unit": "invoice",
+    "verifier": "field_match",
+    "evidence_mode": "synthetic_benchmark",
+    "provenance": "self_reported",
+    "independent_status": "not_established",
+    "payment_status": "not_evaluated",
+    "date_utc": "2026-12-23",
+    "attempted": 20,
+    "retries": 0,
+    "accepted": 8,
+    "acceptance_rate": 0.4,
+    "meets_minimum": false,
+    "currency": "EUR",
+    "cost_components_micros": {
+     "provider": 0,
+     "compute": null,
+     "review": 0,
+     "correction": 0,
+     "other": 0,
+     "setup": null
+    },
+    "full_cost_micros": null,
+    "cost_per_accepted_micros": null,
+    "latency_ms": 228
+   }
+  },
+  {
+   "capability_id": "tesseract-ocr",
+   "status": "measured",
+   "label": "Tesseract OCR",
+   "chain": [
+    "ocr"
+   ],
+   "engine": "tesseract 5.3.4",
+   "settings": "pdftotext -layout; OCR: pdftoppm 180 dpi, tesseract -l eng --psm 6; one shared parser",
+   "run_at": "2026-12-23",
+   "attempted": 20,
+   "accepted": 20,
+   "retries": 0,
+   "acceptance_rate": 1.0,
+   "meets_minimum": true,
+   "by_tier": {
+    "digital": {
+     "attempted": 8,
+     "accepted": 8
+    },
+    "scan": {
+     "attempted": 8,
+     "accepted": 8
+    },
+    "hybrid": {
+     "attempted": 4,
+     "accepted": 4
+    }
+   },
+   "field_match_rate": {
+    "ref": 1.0,
+    "date": 1.0,
+    "amount": 1.0
+   },
+   "provider_fees": {
+    "amount": 0,
+    "currency": "EUR"
+   },
+   "cost_per_accepted_result": {
+    "amount": 0,
+    "currency": "EUR",
+    "basis": "provider fees only"
+   },
+   "compute_seconds": 8.22,
+   "compute_seconds_per_accepted": 0.411,
+   "evidence_level": "measured_execution",
+   "receipt": {
+    "schema_version": "loopdose.receipt/0.1",
+    "receipt_id": "697cb2c4-c629-4b07-8ec2-474ff9b68f29",
+    "contract_fingerprint": "sha256:f1d204ea99a092ac68f78232b5255b5e16b5f01564add292bbc4cafa96067487",
+    "capability": {
+     "id": "tesseract-ocr",
+     "version": "local"
+    },
+    "unit": "invoice",
+    "verifier": "field_match",
+    "evidence_mode": "synthetic_benchmark",
+    "provenance": "self_reported",
+    "independent_status": "not_established",
+    "payment_status": "not_evaluated",
+    "date_utc": "2026-12-23",
+    "attempted": 20,
+    "retries": 0,
+    "accepted": 20,
+    "acceptance_rate": 1.0,
+    "meets_minimum": true,
+    "currency": "EUR",
+    "cost_components_micros": {
+     "provider": 0,
+     "compute": null,
+     "review": 0,
+     "correction": 0,
+     "other": 0,
+     "setup": null
+    },
+    "full_cost_micros": null,
+    "cost_per_accepted_micros": null,
+    "latency_ms": 8221
+   }
+  },
+  {
+   "capability_id": "strategy-text-then-ocr",
+   "status": "measured",
+   "label": "Text first, OCR fallback (strategy using both)",
+   "chain": [
+    "pdf_text",
+    "ocr"
+   ],
+   "engine": "pdftotext version 24.02.0 + tesseract 5.3.4",
+   "settings": "pdftotext -layout; OCR: pdftoppm 180 dpi, tesseract -l eng --psm 6; one shared parser",
+   "run_at": "2026-12-23",
+   "attempted": 20,
+   "accepted": 20,
+   "retries": 12,
+   "acceptance_rate": 1.0,
+   "meets_minimum": true,
+   "by_tier": {
+    "digital": {
+     "attempted": 8,
+     "accepted": 8
+    },
+    "scan": {
+     "attempted": 8,
+     "accepted": 8
+    },
+    "hybrid": {
+     "attempted": 4,
+     "accepted": 4
+    }
+   },
+   "field_match_rate": {
+    "ref": 1.0,
+    "date": 1.0,
+    "amount": 1.0
+   },
+   "provider_fees": {
+    "amount": 0,
+    "currency": "EUR"
+   },
+   "cost_per_accepted_result": {
+    "amount": 0,
+    "currency": "EUR",
+    "basis": "provider fees only"
+   },
+   "compute_seconds": 5.31,
+   "compute_seconds_per_accepted": 0.265,
+   "evidence_level": "measured_execution",
+   "receipt": {
+    "schema_version": "loopdose.receipt/0.1",
+    "receipt_id": "45fc57df-b29f-45f0-9af0-d8d078524ca6",
+    "contract_fingerprint": "sha256:f1d204ea99a092ac68f78232b5255b5e16b5f01564add292bbc4cafa96067487",
+    "capability": {
+     "id": "strategy-text-then-ocr",
+     "version": "local"
+    },
+    "unit": "invoice",
+    "verifier": "field_match",
+    "evidence_mode": "synthetic_benchmark",
+    "provenance": "self_reported",
+    "independent_status": "not_established",
+    "payment_status": "not_evaluated",
+    "date_utc": "2026-12-23",
+    "attempted": 20,
+    "retries": 12,
+    "accepted": 20,
+    "acceptance_rate": 1.0,
+    "meets_minimum": true,
+    "currency": "EUR",
+    "cost_components_micros": {
+     "provider": 0,
+     "compute": null,
+     "review": 0,
+     "correction": 0,
+     "other": 0,
+     "setup": null
+    },
+    "full_cost_micros": null,
+    "cost_per_accepted_micros": null,
+    "latency_ms": 5314
+   }
+  }
+ ]
+}

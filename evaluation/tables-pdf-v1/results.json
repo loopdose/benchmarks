@@ -1,0 +1,69 @@
+{
+ "cycle": "2026-12-23",
+ "tools": {
+  "pdfplumber": "0.11.10",
+  "camelot-py": "1.0.9",
+  "tabula-py": "2.10.0",
+  "java": "OpenJDK 64-Bit Server VM (build 21.0.13.1+2-1-24.04.1-Ubuntu, mixed mode, sharing)",
+  "python": "3.13.18",
+  "platform": "Linux-x86_64"
+ },
+ "contract_fingerprint": "sha256:872c4b2e234de74a076045efa9a4e5ecdccbe2e757e78f824834b7ee06d934fe",
+ "candidates": [
+  {
+   "id": "pdfplumber",
+   "label": "pdfplumber (ruling lines)",
+   "adapter": "pdfplumber-lines",
+   "settings": "extract_tables() defaults",
+   "accepted": 12,
+   "attempted": 20,
+   "seconds": 0.17,
+   "meets_minimum": false,
+   "job_id": "ad47c38f198af4e2c8146a1e6d5d409077e255e796bbcf524615028c94d804b4"
+  },
+  {
+   "id": "pdfplumber",
+   "label": "pdfplumber (text alignment)",
+   "adapter": "pdfplumber-text",
+   "settings": "vertical/horizontal strategy = text",
+   "accepted": 0,
+   "attempted": 20,
+   "seconds": 0.18,
+   "meets_minimum": false,
+   "job_id": "36bbdcbd6df5d18cafcc26cb9ce734b604d0b143cfa506352dca7fc4c685ef95"
+  },
+  {
+   "id": "camelot",
+   "label": "Camelot lattice",
+   "adapter": "camelot-lattice",
+   "settings": "flavor=lattice",
+   "accepted": 12,
+   "attempted": 20,
+   "seconds": 3.73,
+   "meets_minimum": false,
+   "job_id": "fe74961f787ffacdb77aabe612aede58a085a218ea46ba90e9181dedd7f9dab7"
+  },
+  {
+   "id": "camelot",
+   "label": "Camelot stream",
+   "adapter": "camelot-stream",
+   "settings": "flavor=stream",
+   "accepted": 0,
+   "attempted": 20,
+   "seconds": 0.17,
+   "meets_minimum": false,
+   "job_id": "5c422aa880786a79e75152b8993459ab7647ff588651e94b71a972ec93732d58"
+  },
+  {
+   "id": "tabula",
+   "label": "Tabula",
+   "adapter": "tabula-java",
+   "settings": "tabula-py defaults (guess), header=None, values kept as text",
+   "accepted": 0,
+   "attempted": 20,
+   "seconds": 12.82,
+   "meets_minimum": false,
+   "job_id": "41b32fcc6dc8f01057e164fd37eb1e55195256e3b8bad58ff60b60e67c45ea95"
+  }
+ ]
+}

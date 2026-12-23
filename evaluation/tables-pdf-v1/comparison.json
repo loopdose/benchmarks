@@ -1,0 +1,519 @@
+{
+ "id": "tables-pdf-v1",
+ "title": "Tables from PDF: ruled and borderless tables",
+ "dataset": {
+  "name": "loopdose-tables-pdf-v1",
+  "units": 20,
+  "synthetic": true,
+  "tiers": [
+   "multiline",
+   "ruled",
+   "unruled"
+  ],
+  "source": "evaluation/tables-pdf-v1"
+ },
+ "contract": {
+  "task": "Extract a 5-column order table (header and 5 rows) from a PDF",
+  "unit": "document",
+  "acceptance": {
+   "verifier": "field_match",
+   "fields": [
+    {
+     "name": "r0c0",
+     "type": "text"
+    },
+    {
+     "name": "r0c1",
+     "type": "text"
+    },
+    {
+     "name": "r0c2",
+     "type": "text"
+    },
+    {
+     "name": "r0c3",
+     "type": "text"
+    },
+    {
+     "name": "r0c4",
+     "type": "text"
+    },
+    {
+     "name": "r1c0",
+     "type": "text"
+    },
+    {
+     "name": "r1c1",
+     "type": "text"
+    },
+    {
+     "name": "r1c2",
+     "type": "text"
+    },
+    {
+     "name": "r1c3",
+     "type": "text"
+    },
+    {
+     "name": "r1c4",
+     "type": "text"
+    },
+    {
+     "name": "r2c0",
+     "type": "text"
+    },
+    {
+     "name": "r2c1",
+     "type": "text"
+    },
+    {
+     "name": "r2c2",
+     "type": "text"
+    },
+    {
+     "name": "r2c3",
+     "type": "text"
+    },
+    {
+     "name": "r2c4",
+     "type": "text"
+    },
+    {
+     "name": "r3c0",
+     "type": "text"
+    },
+    {
+     "name": "r3c1",
+     "type": "text"
+    },
+    {
+     "name": "r3c2",
+     "type": "text"
+    },
+    {
+     "name": "r3c3",
+     "type": "text"
+    },
+    {
+     "name": "r3c4",
+     "type": "text"
+    },
+    {
+     "name": "r4c0",
+     "type": "text"
+    },
+    {
+     "name": "r4c1",
+     "type": "text"
+    },
+    {
+     "name": "r4c2",
+     "type": "text"
+    },
+    {
+     "name": "r4c3",
+     "type": "text"
+    },
+    {
+     "name": "r4c4",
+     "type": "text"
+    },
+    {
+     "name": "r5c0",
+     "type": "text"
+    },
+    {
+     "name": "r5c1",
+     "type": "text"
+    },
+    {
+     "name": "r5c2",
+     "type": "text"
+    },
+    {
+     "name": "r5c3",
+     "type": "text"
+    },
+    {
+     "name": "r5c4",
+     "type": "text"
+    }
+   ],
+   "min_acceptance_rate": 0.9
+  },
+  "volume": 20,
+  "rights": {
+   "data_retention": "none",
+   "training_use": "forbidden"
+  },
+  "evidence_required": "measured_execution"
+ },
+ "method": "20 frozen synthetic PDF order tables (8 with ruling lines, 8 without lines, 4 ruled with wrapped text), 5 columns by 6 rows each. Every candidate's output goes through the same clean-up (largest table, whitespace collapsed, empty rows and columns and single-cell rows removed), which never sees the reference. Accepted only if all 30 cells match after text normalisation. Measured by Claude.",
+ "limits": "One simple layout per tier; real documents vary more. Each tool ran with defaults or one documented mode; tuning per document (areas, column positions) can raise scores and is not measured. Times are wall time on one test machine. Provider fees are \u20ac0; compute is not converted to euros.",
+ "published_at": "2026-12-23",
+ "candidates": [
+  {
+   "capability_id": "pdfplumber",
+   "status": "measured",
+   "label": "pdfplumber (ruling lines)",
+   "engine": "pdfplumber-lines 0.11.10",
+   "settings": "extract_tables() defaults",
+   "run_at": "2026-12-23",
+   "attempted": 20,
+   "accepted": 12,
+   "retries": 0,
+   "acceptance_rate": 0.6,
+   "meets_minimum": false,
+   "by_tier": {
+    "ruled": {
+     "attempted": 8,
+     "accepted": 8
+    },
+    "unruled": {
+     "attempted": 8,
+     "accepted": 0
+    },
+    "multiline": {
+     "attempted": 4,
+     "accepted": 4
+    }
+   },
+   "field_match_rate": {
+    "cells": 0.6
+   },
+   "provider_fees": {
+    "amount": 0,
+    "currency": "EUR"
+   },
+   "cost_per_accepted_result": {
+    "amount": 0,
+    "currency": "EUR",
+    "basis": "provider fees only"
+   },
+   "compute_seconds": 0.17,
+   "compute_seconds_per_accepted": 0.014,
+   "evidence_level": "measured_execution",
+   "receipt": {
+    "schema_version": "loopdose.receipt/0.1",
+    "receipt_id": "9e596a10-57bb-4676-bcd6-94f0ff7e469d",
+    "contract_fingerprint": "sha256:872c4b2e234de74a076045efa9a4e5ecdccbe2e757e78f824834b7ee06d934fe",
+    "capability": {
+     "id": "pdfplumber",
+     "version": "pdfplumber-lines 0.11.10"
+    },
+    "unit": "document",
+    "verifier": "field_match",
+    "evidence_mode": "synthetic_benchmark",
+    "provenance": "self_reported",
+    "independent_status": "not_established",
+    "payment_status": "not_evaluated",
+    "date_utc": "2026-12-23",
+    "attempted": 20,
+    "retries": 0,
+    "accepted": 12,
+    "acceptance_rate": 0.6,
+    "meets_minimum": false,
+    "currency": "EUR",
+    "cost_components_micros": {
+     "provider": 0,
+     "compute": null,
+     "review": null,
+     "correction": 0,
+     "other": 0,
+     "setup": null
+    },
+    "full_cost_micros": null,
+    "cost_per_accepted_micros": null,
+    "latency_ms": 171
+   }
+  },
+  {
+   "capability_id": "pdfplumber",
+   "status": "measured",
+   "label": "pdfplumber (text alignment)",
+   "engine": "pdfplumber-text 0.11.10",
+   "settings": "vertical/horizontal strategy = text",
+   "run_at": "2026-12-23",
+   "attempted": 20,
+   "accepted": 0,
+   "retries": 0,
+   "acceptance_rate": 0,
+   "meets_minimum": false,
+   "by_tier": {
+    "ruled": {
+     "attempted": 8,
+     "accepted": 0
+    },
+    "unruled": {
+     "attempted": 8,
+     "accepted": 0
+    },
+    "multiline": {
+     "attempted": 4,
+     "accepted": 0
+    }
+   },
+   "field_match_rate": {
+    "cells": 0.567
+   },
+   "provider_fees": {
+    "amount": 0,
+    "currency": "EUR"
+   },
+   "cost_per_accepted_result": null,
+   "compute_seconds": 0.18,
+   "compute_seconds_per_accepted": null,
+   "evidence_level": "measured_execution",
+   "receipt": {
+    "schema_version": "loopdose.receipt/0.1",
+    "receipt_id": "7190faae-a428-4182-bf82-42c1c0d46366",
+    "contract_fingerprint": "sha256:872c4b2e234de74a076045efa9a4e5ecdccbe2e757e78f824834b7ee06d934fe",
+    "capability": {
+     "id": "pdfplumber",
+     "version": "pdfplumber-text 0.11.10"
+    },
+    "unit": "document",
+    "verifier": "field_match",
+    "evidence_mode": "synthetic_benchmark",
+    "provenance": "self_reported",
+    "independent_status": "not_established",
+    "payment_status": "not_evaluated",
+    "date_utc": "2026-12-23",
+    "attempted": 20,
+    "retries": 0,
+    "accepted": 0,
+    "acceptance_rate": 0,
+    "meets_minimum": false,
+    "currency": "EUR",
+    "cost_components_micros": {
+     "provider": 0,
+     "compute": null,
+     "review": null,
+     "correction": 0,
+     "other": 0,
+     "setup": null
+    },
+    "full_cost_micros": null,
+    "cost_per_accepted_micros": null,
+    "latency_ms": 184
+   }
+  },
+  {
+   "capability_id": "camelot",
+   "status": "measured",
+   "label": "Camelot lattice",
+   "engine": "camelot-lattice 1.0.9",
+   "settings": "flavor=lattice",
+   "run_at": "2026-12-23",
+   "attempted": 20,
+   "accepted": 12,
+   "retries": 0,
+   "acceptance_rate": 0.6,
+   "meets_minimum": false,
+   "by_tier": {
+    "ruled": {
+     "attempted": 8,
+     "accepted": 8
+    },
+    "unruled": {
+     "attempted": 8,
+     "accepted": 0
+    },
+    "multiline": {
+     "attempted": 4,
+     "accepted": 4
+    }
+   },
+   "field_match_rate": {
+    "cells": 0.6
+   },
+   "provider_fees": {
+    "amount": 0,
+    "currency": "EUR"
+   },
+   "cost_per_accepted_result": {
+    "amount": 0,
+    "currency": "EUR",
+    "basis": "provider fees only"
+   },
+   "compute_seconds": 3.73,
+   "compute_seconds_per_accepted": 0.311,
+   "evidence_level": "measured_execution",
+   "receipt": {
+    "schema_version": "loopdose.receipt/0.1",
+    "receipt_id": "8e72bf87-f2ef-4de4-898c-d1f1be36c592",
+    "contract_fingerprint": "sha256:872c4b2e234de74a076045efa9a4e5ecdccbe2e757e78f824834b7ee06d934fe",
+    "capability": {
+     "id": "camelot",
+     "version": "camelot-lattice 1.0.9"
+    },
+    "unit": "document",
+    "verifier": "field_match",
+    "evidence_mode": "synthetic_benchmark",
+    "provenance": "self_reported",
+    "independent_status": "not_established",
+    "payment_status": "not_evaluated",
+    "date_utc": "2026-12-23",
+    "attempted": 20,
+    "retries": 0,
+    "accepted": 12,
+    "acceptance_rate": 0.6,
+    "meets_minimum": false,
+    "currency": "EUR",
+    "cost_components_micros": {
+     "provider": 0,
+     "compute": null,
+     "review": null,
+     "correction": 0,
+     "other": 0,
+     "setup": null
+    },
+    "full_cost_micros": null,
+    "cost_per_accepted_micros": null,
+    "latency_ms": 3728
+   }
+  },
+  {
+   "capability_id": "camelot",
+   "status": "measured",
+   "label": "Camelot stream",
+   "engine": "camelot-stream 1.0.9",
+   "settings": "flavor=stream",
+   "run_at": "2026-12-23",
+   "attempted": 20,
+   "accepted": 0,
+   "retries": 0,
+   "acceptance_rate": 0,
+   "meets_minimum": false,
+   "by_tier": {
+    "ruled": {
+     "attempted": 8,
+     "accepted": 0
+    },
+    "unruled": {
+     "attempted": 8,
+     "accepted": 0
+    },
+    "multiline": {
+     "attempted": 4,
+     "accepted": 0
+    }
+   },
+   "field_match_rate": {
+    "cells": 0.4
+   },
+   "provider_fees": {
+    "amount": 0,
+    "currency": "EUR"
+   },
+   "cost_per_accepted_result": null,
+   "compute_seconds": 0.17,
+   "compute_seconds_per_accepted": null,
+   "evidence_level": "measured_execution",
+   "receipt": {
+    "schema_version": "loopdose.receipt/0.1",
+    "receipt_id": "b193883e-471d-4acf-aac8-649a2645db41",
+    "contract_fingerprint": "sha256:872c4b2e234de74a076045efa9a4e5ecdccbe2e757e78f824834b7ee06d934fe",
+    "capability": {
+     "id": "camelot",
+     "version": "camelot-stream 1.0.9"
+    },
+    "unit": "document",
+    "verifier": "field_match",
+    "evidence_mode": "synthetic_benchmark",
+    "provenance": "self_reported",
+    "independent_status": "not_established",
+    "payment_status": "not_evaluated",
+    "date_utc": "2026-12-23",
+    "attempted": 20,
+    "retries": 0,
+    "accepted": 0,
+    "acceptance_rate": 0,
+    "meets_minimum": false,
+    "currency": "EUR",
+    "cost_components_micros": {
+     "provider": 0,
+     "compute": null,
+     "review": null,
+     "correction": 0,
+     "other": 0,
+     "setup": null
+    },
+    "full_cost_micros": null,
+    "cost_per_accepted_micros": null,
+    "latency_ms": 174
+   }
+  },
+  {
+   "capability_id": "tabula",
+   "status": "measured",
+   "label": "Tabula",
+   "engine": "tabula-java 2.10.0",
+   "settings": "tabula-py defaults (guess), header=None, values kept as text",
+   "run_at": "2026-12-23",
+   "attempted": 20,
+   "accepted": 0,
+   "retries": 0,
+   "acceptance_rate": 0,
+   "meets_minimum": false,
+   "by_tier": {
+    "ruled": {
+     "attempted": 8,
+     "accepted": 0
+    },
+    "unruled": {
+     "attempted": 8,
+     "accepted": 0
+    },
+    "multiline": {
+     "attempted": 4,
+     "accepted": 0
+    }
+   },
+   "field_match_rate": {
+    "cells": 0.232
+   },
+   "provider_fees": {
+    "amount": 0,
+    "currency": "EUR"
+   },
+   "cost_per_accepted_result": null,
+   "compute_seconds": 12.82,
+   "compute_seconds_per_accepted": null,
+   "evidence_level": "measured_execution",
+   "receipt": {
+    "schema_version": "loopdose.receipt/0.1",
+    "receipt_id": "749fbc75-b8a7-4d3b-b887-06c099a3e3cb",
+    "contract_fingerprint": "sha256:872c4b2e234de74a076045efa9a4e5ecdccbe2e757e78f824834b7ee06d934fe",
+    "capability": {
+     "id": "tabula",
+     "version": "tabula-java 2.10.0"
+    },
+    "unit": "document",
+    "verifier": "field_match",
+    "evidence_mode": "synthetic_benchmark",
+    "provenance": "self_reported",
+    "independent_status": "not_established",
+    "payment_status": "not_evaluated",
+    "date_utc": "2026-12-23",
+    "attempted": 20,
+    "retries": 0,
+    "accepted": 0,
+    "acceptance_rate": 0,
+    "meets_minimum": false,
+    "currency": "EUR",
+    "cost_components_micros": {
+     "provider": 0,
+     "compute": null,
+     "review": null,
+     "correction": 0,
+     "other": 0,
+     "setup": null
+    },
+    "full_cost_micros": null,
+    "cost_per_accepted_micros": null,
+    "latency_ms": 12816
+   }
+  }
+ ]
+}

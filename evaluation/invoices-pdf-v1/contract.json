@@ -1,0 +1,29 @@
+{
+ "task": "Extract invoice reference, date and gross total from a PDF invoice",
+ "unit": "invoice",
+ "acceptance": {
+  "verifier": "field_match",
+  "fields": [
+   {
+    "name": "ref",
+    "type": "id"
+   },
+   {
+    "name": "date",
+    "type": "date"
+   },
+   {
+    "name": "amount",
+    "type": "number",
+    "tolerance": 0
+   }
+  ],
+  "min_acceptance_rate": 0.9
+ },
+ "volume": 20,
+ "rights": {
+  "data_retention": "none",
+  "training_use": "forbidden"
+ },
+ "evidence_required": "measured_execution"
+}
