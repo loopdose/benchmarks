@@ -1,0 +1,676 @@
+{
+ "dataset": "CORD v2 test split",
+ "source": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+ "license": "CC BY 4.0",
+ "synthetic": false,
+ "parquet_sha256": "51c65f1788faff392abe2a0b55b023eb23e9be551c509138eaa3a832514224e7",
+ "units": 95,
+ "excluded": "receipts without gt_parse.total.total_price",
+ "items": [
+  {
+   "id": "cord-test-000",
+   "sha256": "8612d04b70f430f3aef07fbbd5200e382dcc4152b344cc2eff9f735f05a257c8",
+   "reference": {
+    "total": "60.000"
+   }
+  },
+  {
+   "id": "cord-test-001",
+   "sha256": "5852cbe48df03646524e717e987eb3d0ac329a52fd192070b5fda1222a053789",
+   "reference": {
+    "total": "91000"
+   }
+  },
+  {
+   "id": "cord-test-002",
+   "sha256": "571ac6af26e75de8c06747a8c536c778f19a4562879090813571eddc74603d34",
+   "reference": {
+    "total": "28,000"
+   }
+  },
+  {
+   "id": "cord-test-003",
+   "sha256": "8f73f0c4803ea8815040a50e3389d4f3fa15e8c28cb6d50ea9854f6f6c22bd63",
+   "reference": {
+    "total": "11,000"
+   }
+  },
+  {
+   "id": "cord-test-004",
+   "sha256": "8f3eee7068c96e86cdb2e4b5c53085cb5e1439462edd55c373548cb1962801ad",
+   "reference": {
+    "total": "174,600"
+   }
+  },
+  {
+   "id": "cord-test-005",
+   "sha256": "0b63b666b54ea615d1d05733ee2c6fc24f20e1a6c77b333872fa80fff28b2c48",
+   "reference": {
+    "total": "31.000"
+   }
+  },
+  {
+   "id": "cord-test-006",
+   "sha256": "1c091eb7436b3e5a813eb6492c0350ef4eb14e3fdad78d42da35df669c757292",
+   "reference": {
+    "total": "46,000"
+   }
+  },
+  {
+   "id": "cord-test-007",
+   "sha256": "810d3545f4105b19757c4b8b35934a477cde8cd1875302d9092315d2f960ef93",
+   "reference": {
+    "total": "111,000"
+   }
+  },
+  {
+   "id": "cord-test-008",
+   "sha256": "58716693a6c0733358e66e64d7064a5a845424280bb55f9b5fa137b1af8c92fe",
+   "reference": {
+    "total": "50,000"
+   }
+  },
+  {
+   "id": "cord-test-010",
+   "sha256": "2a5d18c199bdbb75010a54430429cf694b35bdca8bf560d1d0db1fbb090dedb8",
+   "reference": {
+    "total": "17,000"
+   }
+  },
+  {
+   "id": "cord-test-011",
+   "sha256": "d92479ab212713e7a65e56aacc5e68c0713597476608cbc394d997971043010b",
+   "reference": {
+    "total": "230,000"
+   }
+  },
+  {
+   "id": "cord-test-012",
+   "sha256": "b5f8a3a9a5431b8e38a8e5a16011d6a5a457f7ae4c4ef31da77e589c0b1ad882",
+   "reference": {
+    "total": "120,000"
+   }
+  },
+  {
+   "id": "cord-test-013",
+   "sha256": "ca4bf89562b3f55c2c91968ca221a629e48386744a5322596d9c7345648ada13",
+   "reference": {
+    "total": "51.300"
+   }
+  },
+  {
+   "id": "cord-test-014",
+   "sha256": "9dcf1f9f86c909b762767cb07d1cc0db30773d556154ce42e0210f65270ee39d",
+   "reference": {
+    "total": "281,435"
+   }
+  },
+  {
+   "id": "cord-test-015",
+   "sha256": "f1cd67a7d67d04ba8d5b685553b1b5addbf2039d5954ab08c92139c0ad88a796",
+   "reference": {
+    "total": "63.000"
+   }
+  },
+  {
+   "id": "cord-test-016",
+   "sha256": "eef326565b3945217a69afd84c893afdffd03a2f487943661c2423e6d6ec0d7d",
+   "reference": {
+    "total": "70,000"
+   }
+  },
+  {
+   "id": "cord-test-017",
+   "sha256": "4322ab5ec4f0b1365e08af0c31288e65e8cbd2c8eb5241adfb329244acbbb30b",
+   "reference": {
+    "total": "91,000"
+   }
+  },
+  {
+   "id": "cord-test-018",
+   "sha256": "88c35bbd2e2a634e89f2c5bfd30f7b530b1082c1f4e6e7cb3cb913f0b46c3868",
+   "reference": {
+    "total": "156000"
+   }
+  },
+  {
+   "id": "cord-test-019",
+   "sha256": "b076921ed83bdf900cab539f219cac8dddfaa4a99c13f7d66d7303d9f8c4c8c7",
+   "reference": {
+    "total": "176000"
+   }
+  },
+  {
+   "id": "cord-test-020",
+   "sha256": "6213439292eb4c2ad7e04afab6bb5bc7d1d5925d18dc392c36f233d394ca7c19",
+   "reference": {
+    "total": "377,859"
+   }
+  },
+  {
+   "id": "cord-test-021",
+   "sha256": "f4ec833b7b577f39211046770ae40e89f24c2486fe425898a06849384dea5c0f",
+   "reference": {
+    "total": "38.000"
+   }
+  },
+  {
+   "id": "cord-test-022",
+   "sha256": "707ccec39b2fc656f51ecc7294078228e727c10a9b6fbf417be86e7c58d70bb2",
+   "reference": {
+    "total": "40,000"
+   }
+  },
+  {
+   "id": "cord-test-023",
+   "sha256": "fd95d923b0bbed4f81238a7932b1088b4f12335689d333d455704404577c4490",
+   "reference": {
+    "total": "63,000"
+   }
+  },
+  {
+   "id": "cord-test-024",
+   "sha256": "57989ab2c73a37b1c80d1774a07ed3e8adfbc1145566d3f7efb683c1bfe48824",
+   "reference": {
+    "total": "118.000"
+   }
+  },
+  {
+   "id": "cord-test-025",
+   "sha256": "abad751ddbbe3188195a9f502110df589cd39ae49bdf394596bab6f69ff8d81c",
+   "reference": {
+    "total": "43,000"
+   }
+  },
+  {
+   "id": "cord-test-026",
+   "sha256": "ca18f6b8a3b43f3d5b916d382fe2f8e482e318c023884dca8dca3ecc1ab5d562",
+   "reference": {
+    "total": "138.000"
+   }
+  },
+  {
+   "id": "cord-test-027",
+   "sha256": "d7d49831952ad7b7b20b67fc306b73542ad8cf34c32f0e1e6cf99a0c81bc2cdd",
+   "reference": {
+    "total": "61,600"
+   }
+  },
+  {
+   "id": "cord-test-028",
+   "sha256": "d94cc999dbef6b8384afd158cf4757b4df2bd8fadfc8ba4f077b618dc9c32dc0",
+   "reference": {
+    "total": "426,195"
+   }
+  },
+  {
+   "id": "cord-test-029",
+   "sha256": "1f065c268473d727282005e57441c55c3249afe0da54f3bc08823d0cbe730610",
+   "reference": {
+    "total": "145,900"
+   }
+  },
+  {
+   "id": "cord-test-030",
+   "sha256": "52879816c28ebc3a7bc777c31685fb71f36bc4d1f7d7dc9c0b743fc5aced84de",
+   "reference": {
+    "total": "31,500"
+   }
+  },
+  {
+   "id": "cord-test-031",
+   "sha256": "0052502fe9b8b69cb503076cce7b866101b6047ddbf9074660fb49954f90882c",
+   "reference": {
+    "total": "113,886"
+   }
+  },
+  {
+   "id": "cord-test-032",
+   "sha256": "1ff069117e26f1742907192475affdfb5b997e12dc6a1209156d1d10c1c9b94e",
+   "reference": {
+    "total": "24.000"
+   }
+  },
+  {
+   "id": "cord-test-033",
+   "sha256": "c0561fcfa9cd1aea727ae12b63aaadf6e9d721e1bc9510686b53f8622e42a1d5",
+   "reference": {
+    "total": "148,127"
+   }
+  },
+  {
+   "id": "cord-test-034",
+   "sha256": "09ad2a1a4d2275e69ba57b605ca2139679523303595f313f28a86566931a0b8b",
+   "reference": {
+    "total": "93.500"
+   }
+  },
+  {
+   "id": "cord-test-035",
+   "sha256": "453a4ad5aadf63b2a7efdfa0915d45fd72c426254ab8f7c84d5621d56445794c",
+   "reference": {
+    "total": "54,000"
+   }
+  },
+  {
+   "id": "cord-test-036",
+   "sha256": "d01a1be5ce3dac70b0ddddb246a17c32c077360cb00eee25b42a4dac7be13a8d",
+   "reference": {
+    "total": "40,000"
+   }
+  },
+  {
+   "id": "cord-test-038",
+   "sha256": "b7afc72ae79e1c0b23b46c83ae89031bb08ce5aec5e532e7a6f74b9511dc7fda",
+   "reference": {
+    "total": "664,329"
+   }
+  },
+  {
+   "id": "cord-test-040",
+   "sha256": "58a6ddce5023e3ce90f9b2fd094ff9db3c31a89f9524bd57374f86610227a7f5",
+   "reference": {
+    "total": "68,000"
+   }
+  },
+  {
+   "id": "cord-test-041",
+   "sha256": "994b983a7f51670ca67b35bbaf9a11c8852abf1711651448d4ce39f8f8119d6f",
+   "reference": {
+    "total": "365000.00"
+   }
+  },
+  {
+   "id": "cord-test-042",
+   "sha256": "6918a74b515e404d304d33266638698b9054d531eef63689c5ab5f754ce8c94a",
+   "reference": {
+    "total": "16,500"
+   }
+  },
+  {
+   "id": "cord-test-043",
+   "sha256": "8866ed24092f986e451e7a1bc7caac6c3deff6014376a08d445b25597311bb9c",
+   "reference": {
+    "total": "165000.00"
+   }
+  },
+  {
+   "id": "cord-test-044",
+   "sha256": "a5063e010cce24d1b1b91592706533c9741f44391c016b7f4c06f8552328f437",
+   "reference": {
+    "total": "30.000"
+   }
+  },
+  {
+   "id": "cord-test-045",
+   "sha256": "67503d672ef23dc9805f78218172feece7f6138716651bf2a5cb3100cec5fe54",
+   "reference": {
+    "total": "88,000"
+   }
+  },
+  {
+   "id": "cord-test-046",
+   "sha256": "1e237ed0ae2f24fe952a86558cf1742c67527de3d2b249e0a2a13452017fcb2e",
+   "reference": {
+    "total": "40,000"
+   }
+  },
+  {
+   "id": "cord-test-047",
+   "sha256": "568bd64dc2b183936b66699327edb7f74878d6a6fed434f920945f55a1015c9b",
+   "reference": {
+    "total": "63,000.00"
+   }
+  },
+  {
+   "id": "cord-test-048",
+   "sha256": "d686ae743789cf4c8366f064c078527f814e50b7447d85442829aef9f3943708",
+   "reference": {
+    "total": "25,000"
+   }
+  },
+  {
+   "id": "cord-test-049",
+   "sha256": "586d99b4bbdaed4f0aa9f9514eaa1bb0d306d270490eed8ddace08e6cdf804ac",
+   "reference": {
+    "total": "23,000"
+   }
+  },
+  {
+   "id": "cord-test-050",
+   "sha256": "2fbca7b3f73887475bb8c178eac690ff7af83ee90cac3d6e2a2e983d4aa38e85",
+   "reference": {
+    "total": "19,500"
+   }
+  },
+  {
+   "id": "cord-test-051",
+   "sha256": "d7bb9ae6973048a5fccafd2559315523040d6450e6bf678c42c42f58508b9d88",
+   "reference": {
+    "total": "334,000"
+   }
+  },
+  {
+   "id": "cord-test-052",
+   "sha256": "37e9b779d3316249de7c622d77a46abf9ddc684f2cf55cd33bcecc311ee1cef7",
+   "reference": {
+    "total": "40.000"
+   }
+  },
+  {
+   "id": "cord-test-053",
+   "sha256": "def32b0764325a94ef34f733308bbc477d15bda95928eec41bcf541fef346c5d",
+   "reference": {
+    "total": "123.585"
+   }
+  },
+  {
+   "id": "cord-test-054",
+   "sha256": "d29880f5c28ce8e8ab6ba2783231ecf216a71a3c8d61245183f66299b739065d",
+   "reference": {
+    "total": "10,000"
+   }
+  },
+  {
+   "id": "cord-test-055",
+   "sha256": "07ae62e2d56b156014acc0f4e0b701b8d0890b36b4a7a934852429418f743d7b",
+   "reference": {
+    "total": "54,000"
+   }
+  },
+  {
+   "id": "cord-test-056",
+   "sha256": "bd0f59b52e491495518284f614d567f839b31c27c6067e53c79557cd1cf8c387",
+   "reference": {
+    "total": "8,999"
+   }
+  },
+  {
+   "id": "cord-test-058",
+   "sha256": "0f6a25eb66f3aac732d270cb3bfc6e89c4d435eccd9a343d380b1c7799253886",
+   "reference": {
+    "total": "60,500"
+   }
+  },
+  {
+   "id": "cord-test-059",
+   "sha256": "e0dde2c7e46f02fedae4671b4908b84f097f7b047b6d50bee9beb6f59e06f088",
+   "reference": {
+    "total": "680,500"
+   }
+  },
+  {
+   "id": "cord-test-060",
+   "sha256": "69bc755f567870a719b4e87df673d01c9cb29c9d2e12c9e7b060f5aea49538de",
+   "reference": {
+    "total": "26.250"
+   }
+  },
+  {
+   "id": "cord-test-061",
+   "sha256": "d353b8f5a91a1fb031bbde6b91b2143b7282067cd0f8569000b901de79487bf6",
+   "reference": {
+    "total": "24,500"
+   }
+  },
+  {
+   "id": "cord-test-062",
+   "sha256": "bd0c6740660e5ca298761938570aed67136866eee672d92ca8e77a11d632ec36",
+   "reference": {
+    "total": "48.000"
+   }
+  },
+  {
+   "id": "cord-test-063",
+   "sha256": "dd39eb958a1042cd9fc81690c37c70d0cc3c913ab1fe59fd4b59cb93cd915f64",
+   "reference": {
+    "total": "57.000"
+   }
+  },
+  {
+   "id": "cord-test-064",
+   "sha256": "ab257a9dfc56f9c33a30274351a42cfc82700f81ff1b80aef07e511b15570cc0",
+   "reference": {
+    "total": "16.000"
+   }
+  },
+  {
+   "id": "cord-test-065",
+   "sha256": "dda62a3fee5393ff52b18d3ea0dedd847ffcc711ae2543f7d38b9a51b70a1698",
+   "reference": {
+    "total": "13.000"
+   }
+  },
+  {
+   "id": "cord-test-066",
+   "sha256": "c1107b942305c7f4399c346b734905e6cfeab64bcfa9fce2f35780f23ee8e586",
+   "reference": {
+    "total": "40,000"
+   }
+  },
+  {
+   "id": "cord-test-067",
+   "sha256": "973f21ee745adfd47d11fdcc1574afa54612f6f57dfbcda09c58aa32c1d5225a",
+   "reference": {
+    "total": "9.500,00"
+   }
+  },
+  {
+   "id": "cord-test-068",
+   "sha256": "e7f54a6d84378dfc718d38432883e0673d30b46ff3ca59ba32ba1b47e4c762b0",
+   "reference": {
+    "total": "20,000"
+   }
+  },
+  {
+   "id": "cord-test-069",
+   "sha256": "c9a3e92bfd1cfd408bee1695517066e5cbd4bb100d43a10fd1cb4462c30e5fb1",
+   "reference": {
+    "total": "74,000"
+   }
+  },
+  {
+   "id": "cord-test-070",
+   "sha256": "ca0698c4e0e39499e2b5f2ac1ecac60498fc7554a03f5f298d2eeace5af34fe2",
+   "reference": {
+    "total": "1,565,938"
+   }
+  },
+  {
+   "id": "cord-test-071",
+   "sha256": "2c73d02e1528bd76ecdfeae8e3e56fa2eaee5997f0473be80a56738e59350dff",
+   "reference": {
+    "total": "198000"
+   }
+  },
+  {
+   "id": "cord-test-072",
+   "sha256": "0000fb66d5cf4154d84d87f00c363cbdb62f805418aedbaca6e6fbc7cb8c32e8",
+   "reference": {
+    "total": "17,500"
+   }
+  },
+  {
+   "id": "cord-test-073",
+   "sha256": "f7d3da827f59c0623be946b217e9f551c7fb792cabb11b06241595bfad37faf0",
+   "reference": {
+    "total": "22.000"
+   }
+  },
+  {
+   "id": "cord-test-074",
+   "sha256": "06f9f2830f735ba3395ceeae8c4069cbc8542b3f7f828293f5c43522077389cb",
+   "reference": {
+    "total": "330,264"
+   }
+  },
+  {
+   "id": "cord-test-075",
+   "sha256": "30005de028db6cf9f6bee01d7dcfbf07360186636f840c511ba40659b4b83184",
+   "reference": {
+    "total": "282,000"
+   }
+  },
+  {
+   "id": "cord-test-077",
+   "sha256": "88b51b28d0f0f0ac44a3562cd32c5e7fc197f759249bc24b83734fea0ae5fbe4",
+   "reference": {
+    "total": "17,000"
+   }
+  },
+  {
+   "id": "cord-test-078",
+   "sha256": "5c3cce99134902f5a5c39900bc96856ca711d85debc1d1804095660e5c13581f",
+   "reference": {
+    "total": "30.000"
+   }
+  },
+  {
+   "id": "cord-test-079",
+   "sha256": "027f8ee65ccc34bad7908f1b5624b5128014e3a799499053fbf0d7f95fdfae16",
+   "reference": {
+    "total": "22.000"
+   }
+  },
+  {
+   "id": "cord-test-080",
+   "sha256": "e37ed26e77e90f45a0ad33dcb9844c61808ad75e1f4f161debaeb1c45822c3f8",
+   "reference": {
+    "total": "25.000"
+   }
+  },
+  {
+   "id": "cord-test-081",
+   "sha256": "1a4f42860f78a058e3df460125ed3904e1e918ac5914414b7c19455b6e94d4fa",
+   "reference": {
+    "total": "50.000"
+   }
+  },
+  {
+   "id": "cord-test-082",
+   "sha256": "5f93bc30f680281efbdf8f6fdc173df91130d18129cda84de83bef34a15c3a6b",
+   "reference": {
+    "total": "385,000"
+   }
+  },
+  {
+   "id": "cord-test-083",
+   "sha256": "28a8c9e154f9971aaae01212e395618460e610da9eca8f82d05b9b5277eb8c7c",
+   "reference": {
+    "total": "23,000"
+   }
+  },
+  {
+   "id": "cord-test-084",
+   "sha256": "a4116bc24ae37dffbc8d2dff00b671651f39ce63f624247f84af886c3070ebe1",
+   "reference": {
+    "total": "39.600"
+   }
+  },
+  {
+   "id": "cord-test-085",
+   "sha256": "6d7603d5045a6b875a17b1dcfa403625e7d53056d792980deecbc6a6aa7b3836",
+   "reference": {
+    "total": "197.450"
+   }
+  },
+  {
+   "id": "cord-test-086",
+   "sha256": "90cfa5080f92be13fef22693172ca6c775d4f75758136d00e1a3a0ceb2cb7d12",
+   "reference": {
+    "total": "22,000"
+   }
+  },
+  {
+   "id": "cord-test-087",
+   "sha256": "6fab317555c829586943f96fbfda8ec2021f4c2fcd60db666ca7ffac4521aaea",
+   "reference": {
+    "total": "40,150"
+   }
+  },
+  {
+   "id": "cord-test-088",
+   "sha256": "cac2fe7129ff76dbfb047c827e0598ed0b8891f947507600fa7f0c5a48f605d6",
+   "reference": {
+    "total": "47,000"
+   }
+  },
+  {
+   "id": "cord-test-089",
+   "sha256": "6b4557206c3f9ad821bbdcb5c18aa5a7467de1b8a00673d584735e169a0fbb87",
+   "reference": {
+    "total": "40,000"
+   }
+  },
+  {
+   "id": "cord-test-090",
+   "sha256": "ccff186ccabcd127b9ce54bb470c8a060abaaaea6db0de0c8493bc05e80ceec4",
+   "reference": {
+    "total": "29,500"
+   }
+  },
+  {
+   "id": "cord-test-091",
+   "sha256": "39001a5a99707a64f2eb3bee5cb2104d0f39025f76e11b7932c1b8a43137f2e4",
+   "reference": {
+    "total": "21.000"
+   }
+  },
+  {
+   "id": "cord-test-092",
+   "sha256": "131598f69d0706df9e3c7fe7758cecbc4ca53f0a23bae428477adf582179cd04",
+   "reference": {
+    "total": "240.000"
+   }
+  },
+  {
+   "id": "cord-test-093",
+   "sha256": "fa9b5f2a3fd62199e328487d1b7408d6f57846083b2efb082492fc9113321af4",
+   "reference": {
+    "total": "17,999"
+   }
+  },
+  {
+   "id": "cord-test-094",
+   "sha256": "428dff4d7fe1b8a2a89258d341229d313681aac84718885d3f225a0a8b0261a9",
+   "reference": {
+    "total": "140,063"
+   }
+  },
+  {
+   "id": "cord-test-095",
+   "sha256": "2421927a28224bf7bf5b952e22640a53c13bef95b1b78ab49f4ff7a0e118ce6c",
+   "reference": {
+    "total": "61,799"
+   }
+  },
+  {
+   "id": "cord-test-096",
+   "sha256": "ecf08ab2350db2a2861495846cb761ee07307591b708c8042cf8967763e81dc7",
+   "reference": {
+    "total": "41,000"
+   }
+  },
+  {
+   "id": "cord-test-097",
+   "sha256": "4c2016fa28f5a8e5b6acfd762928eb9da2d16777aebb7120216b7c8df4b52bb4",
+   "reference": {
+    "total": "55.000"
+   }
+  },
+  {
+   "id": "cord-test-098",
+   "sha256": "d7f3c76c6562fe034942b11fc161e39b3a468c6f426042be2dc73e05dc1d4ca6",
+   "reference": {
+    "total": "250,690"
+   }
+  },
+  {
+   "id": "cord-test-099",
+   "sha256": "250d56fd7a00f4eab720a28d1a5a20b741803b791d865d0bdc66511c0fa07b4a",
+   "reference": {
+    "total": "75,000"
+   }
+  }
+ ]
+}

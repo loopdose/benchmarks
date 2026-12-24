@@ -1,0 +1,21 @@
+{
+ "task": "Extract the total amount from a photographed retail receipt",
+ "unit": "receipt",
+ "acceptance": {
+  "verifier": "field_match",
+  "fields": [
+   {
+    "name": "total",
+    "type": "number",
+    "tolerance": 0
+   }
+  ],
+  "min_acceptance_rate": 0.9
+ },
+ "volume": 95,
+ "rights": {
+  "data_retention": "none",
+  "training_use": "forbidden"
+ },
+ "evidence_required": "measured_execution"
+}
