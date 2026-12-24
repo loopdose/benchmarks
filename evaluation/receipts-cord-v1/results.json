@@ -1,0 +1,1049 @@
+{
+ "cycle": "2026-12-24",
+ "tools": {
+  "tesseract": "tesseract 5.3.4",
+  "python": "3.13.18",
+  "platform": "Linux-x86_64"
+ },
+ "contract_fingerprint": "sha256:148e801257738fc6f907275630f11d5baa55753a4b84a38d39970174d31e519b",
+ "dataset": "CORD v2 test split",
+ "synthetic": false,
+ "candidates": [
+  {
+   "id": "tesseract-ocr",
+   "label": "Tesseract OCR (page as one block, psm 6)",
+   "accepted": 27,
+   "attempted": 95,
+   "acceptance_rate": 0.2842,
+   "seconds": 57.1,
+   "outputs": [
+    {
+     "id": "cord-test-000",
+     "total": "60,000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-001",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-002",
+     "total": "28,000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-003",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-004",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-005",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-006",
+     "total": "000",
+     "accepted": false
+    },
+    {
+     "id": "cord-test-007",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-008",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-010",
+     "total": "17,000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-011",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-012",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-013",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-014",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-015",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-016",
+     "total": "70,000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-017",
+     "total": "91,000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-018",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-019",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-020",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-021",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-022",
+     "total": "000",
+     "accepted": false
+    },
+    {
+     "id": "cord-test-023",
+     "total": "000",
+     "accepted": false
+    },
+    {
+     "id": "cord-test-024",
+     "total": "118.000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-025",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-026",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-027",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-028",
+     "total": "426,195",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-029",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-030",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-031",
+     "total": "113,886",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-032",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-033",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-034",
+     "total": "5.000",
+     "accepted": false
+    },
+    {
+     "id": "cord-test-035",
+     "total": "000",
+     "accepted": false
+    },
+    {
+     "id": "cord-test-036",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-038",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-040",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-041",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-042",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-043",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-044",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-045",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-046",
+     "total": "40,000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-047",
+     "total": "63,000.00",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-048",
+     "total": "25,000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-049",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-050",
+     "total": "19,00",
+     "accepted": false
+    },
+    {
+     "id": "cord-test-051",
+     "total": "334,000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-052",
+     "total": "40,000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-053",
+     "total": "4",
+     "accepted": false
+    },
+    {
+     "id": "cord-test-054",
+     "total": "10,000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-055",
+     "total": "000",
+     "accepted": false
+    },
+    {
+     "id": "cord-test-056",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-058",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-059",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-060",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-061",
+     "total": "50",
+     "accepted": false
+    },
+    {
+     "id": "cord-test-062",
+     "total": "000",
+     "accepted": false
+    },
+    {
+     "id": "cord-test-063",
+     "total": "57.000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-064",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-065",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-066",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-067",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-068",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-069",
+     "total": "74,000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-070",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-071",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-072",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-073",
+     "total": "22.000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-074",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-075",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-077",
+     "total": "17,000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-078",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-079",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-080",
+     "total": "25.000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-081",
+     "total": "50.000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-082",
+     "total": "000",
+     "accepted": false
+    },
+    {
+     "id": "cord-test-083",
+     "total": "23,000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-084",
+     "total": "39.600",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-085",
+     "total": "450",
+     "accepted": false
+    },
+    {
+     "id": "cord-test-086",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-087",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-088",
+     "total": "47,000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-089",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-090",
+     "total": "29,500",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-091",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-092",
+     "total": "240.000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-093",
+     "total": "90",
+     "accepted": false
+    },
+    {
+     "id": "cord-test-094",
+     "total": "0",
+     "accepted": false
+    },
+    {
+     "id": "cord-test-095",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-096",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-097",
+     "total": "55.000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-098",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-099",
+     "total": "75,000",
+     "accepted": true
+    }
+   ],
+   "receipt": {
+    "schema_version": "loopdose.receipt/0.1",
+    "receipt_id": "50594fab-4def-4770-bad1-443579f995e5",
+    "contract_fingerprint": "sha256:148e801257738fc6f907275630f11d5baa55753a4b84a38d39970174d31e519b",
+    "capability": {
+     "id": "tesseract-ocr",
+     "version": "tesseract 5.3.4"
+    },
+    "unit": "receipt",
+    "verifier": "field_match",
+    "evidence_mode": "synthetic_benchmark",
+    "provenance": "self_reported",
+    "independent_status": "not_established",
+    "payment_status": "not_evaluated",
+    "date_utc": "2026-12-24",
+    "attempted": 95,
+    "retries": 0,
+    "accepted": 27,
+    "acceptance_rate": 0.2842,
+    "meets_minimum": false,
+    "currency": "EUR",
+    "cost_components_micros": {
+     "provider": 0,
+     "compute": null,
+     "review": null,
+     "correction": 0,
+     "other": 0,
+     "setup": null
+    },
+    "full_cost_micros": null,
+    "cost_per_accepted_micros": null,
+    "latency_ms": 57069
+   }
+  },
+  {
+   "id": "tesseract-ocr-psm4",
+   "label": "Tesseract OCR (single column, psm 4)",
+   "accepted": 18,
+   "attempted": 95,
+   "acceptance_rate": 0.1895,
+   "seconds": 32.6,
+   "outputs": [
+    {
+     "id": "cord-test-000",
+     "total": "60,000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-001",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-002",
+     "total": "26.000",
+     "accepted": false
+    },
+    {
+     "id": "cord-test-003",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-004",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-005",
+     "total": "31.000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-006",
+     "total": "000",
+     "accepted": false
+    },
+    {
+     "id": "cord-test-007",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-008",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-010",
+     "total": "17,000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-011",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-012",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-013",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-014",
+     "total": "4345",
+     "accepted": false
+    },
+    {
+     "id": "cord-test-015",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-016",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-017",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-018",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-019",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-020",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-021",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-022",
+     "total": "000",
+     "accepted": false
+    },
+    {
+     "id": "cord-test-023",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-024",
+     "total": "118.000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-025",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-026",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-027",
+     "total": "56,000",
+     "accepted": false
+    },
+    {
+     "id": "cord-test-028",
+     "total": "26,198",
+     "accepted": false
+    },
+    {
+     "id": "cord-test-029",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-030",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-031",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-032",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-033",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-034",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-035",
+     "total": "000",
+     "accepted": false
+    },
+    {
+     "id": "cord-test-036",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-038",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-040",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-041",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-042",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-043",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-044",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-045",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-046",
+     "total": "40,000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-047",
+     "total": "63,000.00",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-048",
+     "total": "25,000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-049",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-050",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-051",
+     "total": "334,000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-052",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-053",
+     "total": "123.585",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-054",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-055",
+     "total": "000",
+     "accepted": false
+    },
+    {
+     "id": "cord-test-056",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-058",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-059",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-060",
+     "total": "26.259",
+     "accepted": false
+    },
+    {
+     "id": "cord-test-061",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-062",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-063",
+     "total": "57.000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-064",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-065",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-066",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-067",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-068",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-069",
+     "total": "000",
+     "accepted": false
+    },
+    {
+     "id": "cord-test-070",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-071",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-072",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-073",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-074",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-075",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-077",
+     "total": "17,000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-078",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-079",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-080",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-081",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-082",
+     "total": "385,000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-083",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-084",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-085",
+     "total": "450",
+     "accepted": false
+    },
+    {
+     "id": "cord-test-086",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-087",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-088",
+     "total": "47,000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-089",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-090",
+     "total": "29,500",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-091",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-092",
+     "total": "240.000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-093",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-094",
+     "total": "140,063",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-095",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-096",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-097",
+     "total": "55.000",
+     "accepted": true
+    },
+    {
+     "id": "cord-test-098",
+     "total": null,
+     "accepted": false
+    },
+    {
+     "id": "cord-test-099",
+     "total": "75,000",
+     "accepted": true
+    }
+   ],
+   "receipt": {
+    "schema_version": "loopdose.receipt/0.1",
+    "receipt_id": "47851c9e-4ba9-4178-9a5c-a36b992963ef",
+    "contract_fingerprint": "sha256:148e801257738fc6f907275630f11d5baa55753a4b84a38d39970174d31e519b",
+    "capability": {
+     "id": "tesseract-ocr-psm4",
+     "version": "tesseract 5.3.4"
+    },
+    "unit": "receipt",
+    "verifier": "field_match",
+    "evidence_mode": "synthetic_benchmark",
+    "provenance": "self_reported",
+    "independent_status": "not_established",
+    "payment_status": "not_evaluated",
+    "date_utc": "2026-12-24",
+    "attempted": 95,
+    "retries": 0,
+    "accepted": 18,
+    "acceptance_rate": 0.1895,
+    "meets_minimum": false,
+    "currency": "EUR",
+    "cost_components_micros": {
+     "provider": 0,
+     "compute": null,
+     "review": null,
+     "correction": 0,
+     "other": 0,
+     "setup": null
+    },
+    "full_cost_micros": null,
+    "cost_per_accepted_micros": null,
+    "latency_ms": 32612
+   }
+  }
+ ]
+}
