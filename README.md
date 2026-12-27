@@ -41,3 +41,7 @@ https://loopdose.com shows these results with the rest of the capability index, 
 
 receipts-cord-v1 uses CORD v2 by NAVER Clova (Park et al., "CORD: A Consolidated Receipt Dataset for Post-OCR Parsing",
 2019), under CC BY 4.0. The images are not copied here; `manifest.json` lists their SHA-256 and the totals used as references.
+
+## Licence
+
+Code (scripts, verifier, receipt format): MIT, see `LICENSE`. Data and results made by Loopdose (generated documents, references, rules, tool outputs and scores): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit "Loopdose" and link to this repository. Third-party data keeps its own licence (see Data credits).
