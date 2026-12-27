@@ -1,0 +1,10 @@
+{
+  "title": "Loopdose benchmarks: document AI tools measured under fixed acceptance rules",
+  "upload_type": "dataset",
+  "description": "<p>Reproducible measurements of document AI tools (OCR, invoice extraction, PDF tables, document conversion). Each benchmark fixes its acceptance rule (a Task Contract) before any tool runs, publishes the documents, references, every tool's raw output and the scoring script, and reports the cost per accepted outcome (CPAO). Independence rules: https://loopdose.com/independence.md</p>",
+  "creators": [{ "name": "Loopdose" }],
+  "keywords": ["benchmark", "document AI", "OCR", "invoice extraction", "cost per accepted outcome", "reproducibility"],
+  "license": "MIT",
+  "access_right": "open",
+  "related_identifiers": [{ "identifier": "https://loopdose.com", "relation": "isDocumentedBy", "scheme": "url" }]
+}
