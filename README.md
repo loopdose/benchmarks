@@ -18,9 +18,9 @@ Requires Python 3.12 and Node 20+.
 ```bash
 sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-eng pandoc libreoffice-writer libreoffice-calc libreoffice-impress
 pip install pdfplumber==0.11.10 camelot-py==1.0.9 tabula-py==2.10.0 'markitdown[docx,xlsx,pptx]==0.1.7'
-python evaluation/invoices-pdf-v1/run.py
-python evaluation/tables-pdf-v1/run.py
-python evaluation/docs-to-text-v1/run.py
+python evaluation/invoices-pdf-v1/run.py --cycle 2026-12-23   # cycle of the published results.json; required
+python evaluation/tables-pdf-v1/run.py --cycle 2026-12-23   # cycle of the published results.json; required
+python evaluation/docs-to-text-v1/run.py --cycle 2026-12-23   # cycle of the published results.json; required
 # real data: download data/test-00000-of-00001-9c204eb3f4e11791.parquet from
 # https://huggingface.co/datasets/naver-clova-ix/cord-v2 (234 MB), then
 pip install pyarrow
