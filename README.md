@@ -12,6 +12,8 @@ Compare open-source OCR, PDF table extraction and Office converters on fixed tes
 | Tesseract OCR 5.3.4 | 20/20 | 20/20 | 8.22 s |
 | Text first, then OCR fallback on 12 files | 20/20 | 20/20 | 5.31 s |
 
+**Would the faster route cost less for your invoices?** [Calculate cost per correct invoice with the Loopdose SDK](https://github.com/loopdose/loopdose/blob/main/README.md#check-your-own-runs). The local command compares two saved JSON batches, checks that the invoice IDs and references match, and flags missing costs such as human review. No installation or document upload required.
+
 The [ground truth](evaluation/invoices-pdf-v1/manifest.json) covers 8 digital, 8 scanned and 4 hybrid PDF invoices. The shared parser uses an exact match for the gross total. Omissions fail. The [original comparison](evaluation/invoices-pdf-v1/comparison.json) gives results by field and document type. A populated but incorrect field may not trigger the fallback.
 
 ### Recheck a different version or acceptance rule
