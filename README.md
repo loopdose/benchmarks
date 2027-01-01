@@ -65,6 +65,8 @@ The first three sets are synthetic and small; receipts-cord-v1 uses real photos 
 
 ## Live results
 
+Browse the [Loopdose results table on Hugging Face](https://huggingface.co/datasets/Loopdose/document-tool-benchmarks) to compare acceptance rules, tool versions and scores. For a rerun of the 20-invoice sample, [share your rule, environment and accepted count in the dataset discussion](https://huggingface.co/datasets/Loopdose/document-tool-benchmarks/discussions/1).
+
 https://loopdose.com shows these results with the rest of the capability index, also through an MCP server at https://loopdose.com/mcp. Harder real-world cases are welcome as issues.
 
 ## Data credits
