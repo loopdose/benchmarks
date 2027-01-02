@@ -2,6 +2,10 @@
 
 Compare open-source OCR, PDF table extraction and Office converters on fixed test sets. The published results include failures. You can inspect them on GitHub without installing tools or uploading documents.
 
+## When the invoice total is right, what else can go wrong?
+
+On [20,000 synthetic invoices in six languages](evaluation/invoices-multilingual-20k/), the layout-aware parser matched 14,920 totals. Only 1,790 invoices passed all five fields. The comparison uses two parsers reading identical Tesseract text. Both missed every Portuguese supplier because of a shared rule limitation. [Download the paired Parquet table](evaluation/invoices-multilingual-20k/paired.parquet) or [run five DuckDB queries](evaluation/invoices-multilingual-20k/queries.sql). The historical PDF test below uses a different contract.
+
 ## PDF invoice OCR benchmark
 
 **Should you always OCR every invoice?** On the same 20 synthetic PDFs, the text-first strategy matched the OCR-only result for invoice totals while taking about 35% less processing time. This comparison covers one template on one machine. Time saved does not establish money saved.

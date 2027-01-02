@@ -1,0 +1,54 @@
+capture invoices total_correct five_correct other_fields_wrong
+clean 5000 4166 655 3511
+fax 5000 3904 346 3558
+photo 5000 2708 217 2491
+scan 5000 4142 572 3570
+all 20000 14920 1790 13130
+series invoices v1_ok v2_ok gained lost oracle_upper_bound
+classic 16000 789 988 420 221 1209
+compact 1999 416 620 206 2 622
+sidebar 2001 165 182 19 2 184
+all 20000 1370 1790 645 225 2015
+partial invoices v1_amount_ok v2_amount_ok v2_amount_pct
+False 12827 6827 9715 75.74
+True 3173 1657 2209 69.62
+capture lang invoices v1_ok v2_ok
+clean de 834 290 273
+clean en 833 121 103
+clean es 834 34 35
+clean fr 833 1 210
+clean it 833 62 34
+clean pt 833 0 0
+fax de 834 145 136
+fax en 833 45 41
+fax es 834 19 19
+fax fr 833 5 118
+fax it 833 40 32
+fax pt 833 0 0
+photo de 834 70 88
+photo en 833 21 24
+photo es 834 14 17
+photo fr 833 9 63
+photo it 833 18 25
+photo pt 833 0 0
+scan de 834 272 251
+scan en 833 103 92
+scan es 834 39 38
+scan fr 833 1 148
+scan it 833 61 43
+scan pt 833 0 0
+lang invoices supplier_ok total_ok v1_ok v2_ok
+de 3336 2317 2637 777 748
+en 3332 2190 2559 290 260
+es 3336 549 2622 106 109
+fr 3332 2040 2727 16 539
+it 3332 491 1758 181 134
+pt 3332 0 2617 0 0
+supplier 7587 7587 0 0
+vat_id 14060 14060 0 0
+invoice_number 8175 8275 822 922
+invoice_date 10276 10643 2 369
+total 10381 14920 1052 5591
+pass 1370 1790 225 645
+DuckDB 2.0.1 Parquet SHA256 116b3266c803c6d860e1bbf4d0550a23addfd147a7f212c9b4580b10914dc9f8
+Disagreements with published rows 0
