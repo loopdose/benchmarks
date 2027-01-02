@@ -31,3 +31,5 @@ The simple parser passed 1,370 invoices. The layout-aware parser passed 1,790. S
 French accounts for a gain of 523 passes, larger than the overall gain of 420. The effect reverses outside French in aggregate. The two parsers share an important failure on Portuguese invoices. Both miss the supplier on all 3,332, even though the second parser gets 2,617 totals right. Their shared rule expects a word boundary after a corporate suffix ending in punctuation. Run `python suffix_check.py` to see the failure on perfectly typed supplier lines. These are frozen baselines. This limitation belongs to the parser, not the Portuguese language.
 
 Try the [five SQL queries](queries.sql), inspect the [recorded outputs](results.txt) or [reproduce the images, OCR and scoring](method.md). The five required fields are legal supplier, supplier VAT ID, invoice number, issue date and total before partial payments. The amount tolerance is 0.01 EUR. The study is separate from the historical 20-PDF sample, with a different contract and input format.
+
+[Decision queries](../../queries/) · [All studies](../../BENCHMARKS.md)

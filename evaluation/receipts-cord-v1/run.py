@@ -93,7 +93,12 @@ def main():
                 "license": "CC BY 4.0", "synthetic": False, "parquet_sha256": PARQUET_SHA256,
                 "units": len(units), "excluded": "receipts without gt_parse.total.total_price",
                 "items": [{"id": u["id"], "sha256": u["sha256"], "reference": u["reference"]} for u in units]}
-    (HERE / "manifest.json").write_text(json.dumps(manifest, indent=1) + "\n")
+    if manifest != json.loads((HERE / "manifest.json").read_text()):
+        raise SystemExit("Receipt manifest differs from published evidence")
+    runs = HERE / "runs"
+    runs.mkdir(exist_ok=True)
+    run_dir = Path(tempfile.mkdtemp(prefix=dt.date.fromisoformat(a.cycle).isoformat() + "-", dir=runs))
+    (run_dir / "manifest.json").write_text(json.dumps(manifest, indent=1) + "\n")
     versions = {"tesseract": subprocess.run(["tesseract", "--version"], capture_output=True, text=True).stdout.splitlines()[0],
                 "python": platform.python_version(), "platform": platform.system() + "-" + platform.machine()}
     fingerprint = protocol("fingerprint", contract)
@@ -117,9 +122,10 @@ def main():
                                     for it, r in zip(items, v["items"])],
                         "receipt": rep["receipt"]})
         print("%s: %d/%d in %.1f s" % (cand["id"], v["accepted"], v["attempted"], ms / 1000))
-    (HERE / "results.json").write_text(json.dumps({"cycle": a.cycle, "tools": versions, "contract_fingerprint": fingerprint,
+    (run_dir / "results.json").write_text(json.dumps({"cycle": a.cycle, "tools": versions, "contract_fingerprint": fingerprint,
                                                    "dataset": manifest["dataset"], "synthetic": False,
                                                    "candidates": results}, indent=1) + "\n")
+    print("Review-only results:", run_dir / "results.json")
 
 
 if __name__ == "__main__":

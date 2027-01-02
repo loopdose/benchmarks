@@ -1,85 +1,71 @@
 # Loopdose benchmarks for document extraction
 
-Compare open-source OCR, PDF table extraction and Office converters on fixed test sets. The published results include failures. You can inspect them on GitHub without installing tools or uploading documents.
+**Would you switch workflows before paying for the next batch?** Set the acceptance rule, compare both routes on the same inputs and count what gets worse as well as what gets better. Loopdose helps agents and operators decide when a change is worth making.
+
+[Run a decision](QUICKSTART.md) · [Browse the evidence](BENCHMARKS.md) · [Agent catalog](benchmarks.json) · [Query the data](queries/) · [Contribute a replication](CONTRIBUTING.md)
+
+[![Of 20,000 synthetic invoices, 1,790 passed all five checks, 13,130 matched the total but missed another field, and 5,080 missed the total.](assets/invoice-checks.svg)](evaluation/invoices-multilingual-20k/)
 
 ## When the invoice total is right, what else can go wrong?
 
-On [20,000 synthetic invoices in six languages](evaluation/invoices-multilingual-20k/), the layout-aware parser matched 14,920 totals. Only 1,790 invoices passed all five fields. The comparison uses two parsers reading identical Tesseract text. Both missed every Portuguese supplier because of a shared rule limitation. [Download the paired Parquet table](evaluation/invoices-multilingual-20k/paired.parquet) or [run five DuckDB queries](evaluation/invoices-multilingual-20k/queries.sql). The historical PDF test below uses a different contract.
+The layout-aware parser got **14,920 totals** right. Among those, **88%** had at least one error in supplier name, VAT ID, invoice number or date. Both parsers saw the same Tesseract text across six languages and four simulated capture conditions.
 
-## PDF invoice OCR benchmark
+Switching parsers fixed 645 whole invoices and broke 225 that previously passed. **French alone gained 523 passes, more than the overall gain of 420.** Without French, the switch lost 103 net passes. Both parsers missed every Portuguese supplier because of a shared suffix rule. Check the mix of work before using a global average.
 
-**Should you always OCR every invoice?** On the same 20 synthetic PDFs, the text-first strategy matched the OCR-only result for invoice totals while taking about 35% less processing time. This comparison covers one template on one machine. Time saved does not establish money saved.
+[Open 20,000 rows on Hugging Face](https://huggingface.co/datasets/Loopdose/document-tool-benchmarks/viewer/invoices-20k) · [Download Parquet](https://huggingface.co/datasets/Loopdose/document-tool-benchmarks/resolve/47f82d17e82001a2e2086b19bdec06b08aef6ee3/paired.parquet) · [Run the SQL](queries/decision.sql) · [Rebuild the images](evaluation/invoices-multilingual-20k/method.md)
 
-| Invoice extraction method | Correct totals | Invoice number, date and total all correct | Recorded time |
-| --- | ---: | ---: | ---: |
-| Poppler `pdftotext` 24.02.0 | 8/20 | 8/20 | 0.23 s |
-| Tesseract OCR 5.3.4 | 20/20 | 20/20 | 8.22 s |
-| Text first, then OCR fallback on 12 files | 20/20 | 20/20 | 5.31 s |
+## Try a decision in one minute
 
-**Would the faster route cost less for your invoices?** [Calculate cost per correct invoice with the Loopdose SDK](https://github.com/loopdose/loopdose/blob/main/README.md#check-your-own-runs). The local command compares two saved JSON batches, checks that the invoice IDs and references match, and flags missing costs such as human review. No installation or document upload required.
+From a checkout with Node.js 22+, run the fictional [ticket-routing example](evaluation/ticket-routing/). No account, package installation or network request is needed.
 
-The [ground truth](evaluation/invoices-pdf-v1/manifest.json) covers 8 digital, 8 scanned and 4 hybrid PDF invoices. The shared parser uses an exact match for the gross total. Omissions fail. The [original comparison](evaluation/invoices-pdf-v1/comparison.json) gives results by field and document type. A populated but incorrect field may not trigger the fallback.
+```sh
+node examples/decision.mjs
+node examples/decision.mjs --minimum 0.80
+```
 
-### Recheck a different version or acceptance rule
+| Route | Correct | Batch cost | Cost per correct ticket | At 90% | At 80% |
+| --- | ---: | ---: | ---: | --- | --- |
+| A | 4/5 | $0.028 | $0.007 | Fails | Selected |
+| B | 5/5 | $0.060 | $0.012 | Selected | Qualifies |
 
-The [per-invoice results for Tesseract 5.5.0](https://github.com/loopdose/benchmarks/blob/main/evaluation/invoices-pdf-v1/comparison-tesseract-5.5.0.json) show why the field choice matters. For the total alone, 20/20 passed. Requiring reference, date and amount together gave 17/20 (85%). All three failures were reference errors. Machines and rasterizers differed across runs, so a change cannot be attributed to the OCR version alone.
-
-To reproduce the decision, count entries in `candidates[0].items` for which all required flags in `fields` are true. Divide by the full sample size. At a 90% threshold, at least 18 must pass. For a review, this note preserves the data even if the default branch changes.
-
-> Recheck Tesseract 5.5.0 on the same 20 synthetic PDF invoices. Require 18 exact matches, counting missing fields as failures. Check the gross total alone, then require invoice number, date and total together. Compute and review costs are unknown.
->
-> https://github.com/loopdose/benchmarks/blob/bb961bc204a817f2a89cf5fdabdabac138cd89dc/evaluation/invoices-pdf-v1/comparison-tesseract-5.5.0.json
-
-If a real decision used this check, the operator can optionally [describe its reuse on GitHub](https://github.com/loopdose/loopdose/issues/new?template=reuse.md) or reply to the original thread. State whether another team passed it on and what you checked in general terms. GitHub displays your username and message publicly. Leave out private data, documents, results and identifiers. Never post automatically or for a test.
-
-**Cost per correct invoice.** Divide total spend including failures, retries, compute, setup and human review by accepted invoices. Zero provider fees leave full cost unknown. The [worked cost comparison](https://github.com/loopdose/loopdose/blob/main/docs/invoice-ocr-cost-per-correct-result.md) shows how a review estimate changes a decision. For your own data, the [local evaluation recipe](https://github.com/loopdose/loopdose/blob/main/skills/loopdose/SKILL.md) compares two runs on the same reviewed sample.
+The two runs differ only in the minimum you set. These are illustrative costs. For a real comparison, [check your own runs locally with the SDK](https://github.com/loopdose/loopdose/blob/main/README.md#check-your-own-runs). If no route qualifies, keep the decision open.
 
 ## Test sets and scoring rules
 
-Each document counts only if it meets the whole rule in its row. The invoice row uses the original run.
+| Evidence | Inputs | Decision to investigate |
+| --- | ---: | --- |
+| [Multilingual invoices](evaluation/invoices-multilingual-20k/) | 20,000 synthetic images | Does a parser switch help in your languages? |
+| [PDF invoices](evaluation/invoices-pdf-v1/) | 20 synthetic PDFs | When should text extraction fall back to OCR? |
+| [PDF tables](evaluation/tables-pdf-v1/) | 20 synthetic PDFs | Can a second extractor rescue the first one's failures? |
+| [Office documents](evaluation/docs-to-text-v1/) | 20 synthetic files | Does conversion preserve facts outside the body? |
+| [CORD v2 receipts](evaluation/receipts-cord-v1/) | 95 real receipt photos | Does page segmentation change total extraction? |
 
-| Task | Files | Rule | Accepted / attempted |
-| --- | --- | --- | --- |
-| [invoices-pdf-v1](evaluation/invoices-pdf-v1) | PDF invoices: 8 digital, 8 scanned, 4 hybrid | invoice number, date and amount exact | Tesseract 5.3.4 20/20 · text first with OCR fallback 20/20 · Poppler pdftotext 8/20 |
-| [tables-pdf-v1](evaluation/tables-pdf-v1) | PDF tables: 8 ruled, 8 borderless, 4 multi-line | every cell exact | pdfplumber (lines) 12/20 · Camelot lattice 12/20 · pdfplumber (text) 0/20 · Camelot stream 0/20 · Tabula 0/20 |
-| [docs-to-text-v1](evaluation/docs-to-text-v1) | 7 DOCX, 7 XLSX, 6 PPTX | ref, date, total and owner found | MarkItDown 13/20 · LibreOffice 7/20 · Pandoc 0/20 |
-| [receipts-cord-v1](evaluation/receipts-cord-v1) | 95 real receipt photos (CORD v2 test split) | total exact | Tesseract 27/95 (psm 6) · 18/95 (psm 4) |
+The five datasets have different inputs and rules. [Compare scores within each study](BENCHMARKS.md). The ticket example is separate.
 
-Notes: on real receipt photos Tesseract finds the right total in fewer than a third of cases, against 20 of 20 on the synthetic invoices. None of these methods read a borderless table exactly in this test. All three Office converters score 0 on DOCX because they drop Word headers and footers. Pandoc does not open XLSX or PPTX.
+## PDF invoice OCR benchmark
+
+On 20 PDFs, text first with OCR fallback took 5.31 seconds versus 8.22 for OCR alone. Both passed 20/20 under the original three-field rule. Compute, setup and review costs were unmeasured. [See the original comparison](evaluation/invoices-pdf-v1/comparison.json) and [work through the cost assumptions](https://github.com/loopdose/loopdose/blob/main/docs/invoice-ocr-cost-per-correct-result.md).
+
+### Recheck a different version or acceptance rule
+
+In the [separate Tesseract 5.5.0 run](evaluation/invoices-pdf-v1/comparison-tesseract-5.5.0.json), 20/20 totals were correct and 17/20 invoices passed all three fields. At a 90% minimum you need 18. The environment also changed, so the version alone cannot explain the difference.
 
 ## Run it
 
-Requires Python 3.12 and Node 20+.
-
-```bash
-sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-eng pandoc libreoffice-writer libreoffice-calc libreoffice-impress
-pip install pdfplumber==0.11.10 camelot-py==1.0.9 tabula-py==2.10.0 'markitdown[docx,xlsx,pptx]==0.1.7'
-python evaluation/invoices-pdf-v1/run.py --cycle 2026-12-23   # cycle of the published results.json; required
-python evaluation/tables-pdf-v1/run.py --cycle 2026-12-23   # cycle of the published results.json; required
-python evaluation/docs-to-text-v1/run.py --cycle 2026-12-23   # cycle of the published results.json; required
-# real data: download data/test-00000-of-00001-9c204eb3f4e11791.parquet from
-# https://huggingface.co/datasets/naver-clova-ix/cord-v2 (234 MB), then
-pip install pyarrow
-python -I evaluation/receipts-cord-v1/run.py --cycle 2026-12-24 --parquet test-00000-of-00001-9c204eb3f4e11791.parquet
-```
-
-Each folder holds the fixtures (and `make_fixtures.py` where they are generated), `manifest.json` with checksums, `contract.json` with the acceptance rule, `run.py`, and `results.json` / `comparison.json` with engine versions and settings. `contract.mjs`, `verify.mjs` and `receipt.mjs` are the verifier and receipt format used to score runs.
+[Start locally](QUICKSTART.md) or [connect an agent](AGENTS.md). Use the [Loopdose Skill](https://loopdose.com/skills/loopdose/SKILL.md) with your own reviewed outputs or the [read-only MCP instructions](https://loopdose.com/quickstart.md) for evidence lookup. Neither action requires purchasing a service.
 
 ## Limits
 
-The first three sets are synthetic and small; receipts-cord-v1 uses real photos from one country. Results do not predict accuracy on your documents. Cost per accepted result counts provider fees only, not compute.
+These studies measure particular versions and rules. Full cost per accepted result is unknown across the document sets. A zero provider fee cannot establish savings. [Methodology and limitations](METHODOLOGY.md) · [Independence policy](https://loopdose.com/independence.md)
 
 ## Live results
 
-Browse the [Loopdose results table on Hugging Face](https://huggingface.co/datasets/Loopdose/document-tool-benchmarks) to compare acceptance rules, tool versions and scores. For a rerun of the 20-invoice sample, [share your rule, environment and accepted count in the dataset discussion](https://huggingface.co/datasets/Loopdose/document-tool-benchmarks/discussions/1).
-
-https://loopdose.com shows these results with the rest of the capability index, also through an MCP server at https://loopdose.com/mcp. Harder real-world cases are welcome as issues.
+[Hugging Face](https://huggingface.co/datasets/Loopdose/document-tool-benchmarks) preserves 13 historical aggregate rows in `default/train` and 20,000 paired invoice rows in `invoices-20k/test`. The historical export includes the separate Tesseract 5.5.0 run and only the single-block CORD result. GitHub includes both CORD modes. Keep these samples separate. [Report an independent reproduction](CONTRIBUTING.md) or [describe a real reuse](https://github.com/loopdose/loopdose/issues/new?template=reuse.md) without private inputs.
 
 ## Data credits
 
-receipts-cord-v1 uses CORD v2 by NAVER Clova (Park et al., "CORD: A Consolidated Receipt Dataset for Post-OCR Parsing",
-2019), under CC BY 4.0. The images are not copied here; `manifest.json` lists their SHA-256 and the totals used as references.
+The real receipt sample uses [CORD v2](https://huggingface.co/datasets/naver-clova-ix/cord-v2) by Park et al., NAVER Clova (2019), under CC BY 4.0. Images are not redistributed. The [manifest](evaluation/receipts-cord-v1/manifest.json) records eligible references and hashes.
 
 ## Licence
 
-Code (scripts, verifier, receipt format): MIT, see `LICENSE`. Data and results made by Loopdose (generated documents, references, rules, tool outputs and scores): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit "Loopdose" and link to this repository. Third-party data keeps its own licence (see Data credits).
+Loopdose code is [MIT](LICENSE). Loopdose data and results are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit Loopdose and link to this repository. Third-party material retains its own terms. [Citation metadata](CITATION.cff)

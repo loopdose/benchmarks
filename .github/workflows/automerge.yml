@@ -32,6 +32,13 @@ jobs:
           node --input-type=module -e "await import('./contract.mjs'); await import('./verify.mjs'); await import('./receipt.mjs')"
           for f in evaluation/*/*.json; do python -c "import json,sys; json.load(open(sys.argv[1]))" "$f"; done
           python -m py_compile evaluation/*/run.py
+      - name: Check contracts, results, Parquet, SQL, examples and local links
+        run: |
+          python -m pip install --only-binary=:all: duckdb==2.0.1
+          python scripts/check.py
+      - name: Check public links and Hugging Face mirrors
+        continue-on-error: true
+        run: python scripts/check_online.py
       - name: Check for files that need Carlos
         id: guard
         env:

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite the dataset and include the exact Git revision and study path used."
+type: dataset
+title: "Loopdose benchmarks for document extraction"
+authors:
+  - name: "Loopdose"
+repository-code: "https://github.com/loopdose/benchmarks"
+url: "https://huggingface.co/datasets/Loopdose/document-tool-benchmarks"
+license: CC-BY-4.0

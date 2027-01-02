@@ -84,6 +84,8 @@ def main():
         if not re.fullmatch(r"fixtures/O[0-9]{2}\.(docx|xlsx|pptx)", it["file"]) or sha((HERE / it["file"]).read_bytes()) != it["sha256"]:
             raise SystemExit("Fixture changed after freezing: " + it["file"])
     v = versions(); fp = protocol("fingerprint", contract)
+    if v["libreoffice"].startswith("LibreOfficeDev 26.8.0.0.alpha0 2c87e51"):
+        raise SystemExit("Unsafe temporary file growth observed on this development build. Use stable LibreOffice (reference 24.2.7.2).")
     dataset = sha(json.dumps(manifest["items"], sort_keys=True).encode())
     code = sha((HERE / "run.py").read_bytes() + (HERE / "protocol-bridge.mjs").read_bytes())
     key = sha(json.dumps({"cycle": a.cycle, "tools": v, "code": code, "contract": fp, "dataset": dataset}, sort_keys=True).encode())
