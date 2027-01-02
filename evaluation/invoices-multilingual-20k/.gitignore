@@ -1,0 +1,7 @@
+images/
+lang/
+*.jsonl
+*.local
+*.log
+__pycache__/
+reproduced.parquet
