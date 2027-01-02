@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "paths_relative_to": "repository root",
+  "comparison_scope": "Same sample, contract and cost scope. Null cost means unknown.",
+  "guides": [
+    "QUICKSTART.md",
+    "METHODOLOGY.md",
+    "CONTRIBUTING.md"
+  ],
+  "queries": "queries/decision.sql",
+  "benchmarks": [
+    {
+      "id": "invoices-multilingual-20k",
+      "task": "Extract supplier, supplier VAT ID, invoice number, invoice date and invoice total from a European supplier invoice",
+      "unit": "invoice",
+      "synthetic": true,
+      "guide": "evaluation/invoices-multilingual-20k/README.md",
+      "contract": "evaluation/invoices-multilingual-20k/contract.json",
+      "contract_sha256": "80f4f4c8d243f6d255ec4b3f053ca34300b827b6a76cec2f43bc442b0db66b90",
+      "evidence": "evaluation/invoices-multilingual-20k/paired.parquet",
+      "evidence_sha256": "116b3266c803c6d860e1bbf4d0550a23addfd147a7f212c9b4580b10914dc9f8",
+      "full_cost_per_accepted_usd": null,
+      "viewer": "https://huggingface.co/datasets/Loopdose/document-tool-benchmarks/viewer/invoices-20k",
+      "manifest": "evaluation/invoices-multilingual-20k/manifest.sha256",
+      "rows": "one per invoice",
+      "units": 20000,
+      "candidates": [
+        {
+          "label": "Simple parser (v1)",
+          "accepted": 1370,
+          "attempted": 20000
+        },
+        {
+          "label": "Layout-aware parser (v2)",
+          "accepted": 1790,
+          "attempted": 20000
+        }
+      ]
+    },
+    {
+      "id": "invoices-pdf-v1",
+      "task": "Extract invoice reference, date and gross total from a PDF invoice",
+      "unit": "invoice",
+      "synthetic": true,
+      "guide": "evaluation/invoices-pdf-v1/README.md",
+      "contract": "evaluation/invoices-pdf-v1/contract.json",
+      "contract_sha256": "cac8df95593b6fcd4101a99c30a1b3d17e0b1238d7084dfc1c6dc5e028ade6ce",
+      "evidence": "evaluation/invoices-pdf-v1/results.json",
+      "evidence_sha256": "20f2988e5365116e3d5afb5c69b1ab218631eeb98d90aea007c11f29b2eca64c",
+      "full_cost_per_accepted_usd": null,
+      "manifest": "evaluation/invoices-pdf-v1/manifest.json",
+      "units": 20,
+      "rows": "candidate summaries",
+      "candidates": [
+        {
+          "label": "Poppler pdftotext",
+          "accepted": 8,
+          "attempted": 20,
+          "seconds": 0.23
+        },
+        {
+          "label": "Tesseract OCR",
+          "accepted": 20,
+          "attempted": 20,
+          "seconds": 8.22
+        },
+        {
+          "label": "Text first, OCR fallback (strategy using both)",
+          "accepted": 20,
+          "attempted": 20,
+          "seconds": 5.31
+        }
+      ],
+      "separate_run": {
+        "evidence": "evaluation/invoices-pdf-v1/comparison-tesseract-5.5.0.json",
+        "evidence_sha256": "bb4aa36815779df37a5e964371640069374448b6519dec6804b875c5814caaa2",
+        "same_sample": true,
+        "candidates": [
+          {
+            "label": "Tesseract OCR 5.5.0",
+            "accepted": 17,
+            "attempted": 20
+          }
+        ]
+      }
+    },
+    {
+      "id": "tables-pdf-v1",
+      "task": "Extract a 5-column order table (header and 5 rows) from a PDF",
+      "unit": "document",
+      "synthetic": true,
+      "guide": "evaluation/tables-pdf-v1/README.md",
+      "contract": "evaluation/tables-pdf-v1/contract.json",
+      "contract_sha256": "704f17da72004791fc4768f02b68dbecf914a409ba19d30d59edb5e97630a924",
+      "evidence": "evaluation/tables-pdf-v1/results.json",
+      "evidence_sha256": "8c645c02c935104799a328cc75bce3b3b67eda0ed9626e549bb0ace8eb43c49b",
+      "full_cost_per_accepted_usd": null,
+      "manifest": "evaluation/tables-pdf-v1/manifest.json",
+      "units": 20,
+      "rows": "candidate summaries",
+      "candidates": [
+        {
+          "label": "pdfplumber (ruling lines)",
+          "accepted": 12,
+          "attempted": 20,
+          "seconds": 0.17
+        },
+        {
+          "label": "pdfplumber (text alignment)",
+          "accepted": 0,
+          "attempted": 20,
+          "seconds": 0.18
+        },
+        {
+          "label": "Camelot lattice",
+          "accepted": 12,
+          "attempted": 20,
+          "seconds": 3.73
+        },
+        {
+          "label": "Camelot stream",
+          "accepted": 0,
+          "attempted": 20,
+          "seconds": 0.17
+        },
+        {
+          "label": "Tabula",
+          "accepted": 0,
+          "attempted": 20,
+          "seconds": 12.82
+        }
+      ]
+    },
+    {
+      "id": "docs-to-text-v1",
+      "task": "Convert a Word, Excel or PowerPoint file to text an agent can read, keeping reference, date, total and owner",
+      "unit": "document",
+      "synthetic": true,
+      "guide": "evaluation/docs-to-text-v1/README.md",
+      "contract": "evaluation/docs-to-text-v1/contract.json",
+      "contract_sha256": "699d15e478b18870f15e6dbf61f3cb064a9e249be84da95c9ce190c2c9918190",
+      "evidence": "evaluation/docs-to-text-v1/results.json",
+      "evidence_sha256": "5b37085353d00c026f0b50c90a985fe2e241cc78ad74629c6be613ab03cfe02f",
+      "full_cost_per_accepted_usd": null,
+      "manifest": "evaluation/docs-to-text-v1/manifest.json",
+      "units": 20,
+      "rows": "candidate summaries",
+      "candidates": [
+        {
+          "label": "MarkItDown",
+          "accepted": 13,
+          "attempted": 20,
+          "seconds": 2.37
+        },
+        {
+          "label": "Pandoc",
+          "accepted": 0,
+          "attempted": 20,
+          "seconds": 1.07
+        },
+        {
+          "label": "LibreOffice headless",
+          "accepted": 7,
+          "attempted": 20,
+          "seconds": 7.82
+        }
+      ]
+    },
+    {
+      "id": "receipts-cord-v1",
+      "task": "Extract the total amount from a photographed retail receipt",
+      "unit": "receipt",
+      "synthetic": false,
+      "guide": "evaluation/receipts-cord-v1/README.md",
+      "contract": "evaluation/receipts-cord-v1/contract.json",
+      "contract_sha256": "c86949bf46af64ff043d59b563f5a4532fc2204c4bd573854ec0f8c1b9249319",
+      "evidence": "evaluation/receipts-cord-v1/results.json",
+      "evidence_sha256": "ab5708429f0a5d1fb247817c09c735a3762756b1653ef565217188d0709c09bf",
+      "full_cost_per_accepted_usd": null,
+      "manifest": "evaluation/receipts-cord-v1/manifest.json",
+      "units": 95,
+      "rows": "candidate summaries",
+      "candidates": [
+        {
+          "label": "Tesseract OCR (page as one block, psm 6)",
+          "accepted": 27,
+          "attempted": 95,
+          "seconds": 57.1
+        },
+        {
+          "label": "Tesseract OCR (single column, psm 4)",
+          "accepted": 18,
+          "attempted": 95,
+          "seconds": 32.6
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ticket-routing",
+      "kind": "fictional",
+      "input": "evaluation/ticket-routing/batch.json",
+      "command": "node examples/decision.mjs"
+    }
+  ]
+}

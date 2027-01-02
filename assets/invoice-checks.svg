@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="292" viewBox="0 0 1040 292" role="img" aria-labelledby="title desc">
+  <title id="title">One invoice batch, two definitions of success</title>
+  <desc id="desc">Out of 20,000 synthetic invoices, the layout-aware parser matched all five fields on 1,790, matched the total but missed other fields on 13,130, and missed the total on 5,080.</desc>
+  <rect width="1040" height="292" rx="18" fill="#0c1e30"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g fill="#a2c2d7" font-size="16" letter-spacing="2">
+      <text x="40" y="41">LOOPDOSE  /  INVOICE EXTRACTION</text>
+      <text x="1000" y="41" text-anchor="end">20,000 SYNTHETIC INVOICES</text>
+    </g>
+    <text x="40" y="91" font-size="34" fill="#f3f8ff" font-weight="700">When is the right total still a failed invoice?</text>
+    <g transform="translate(40 120)">
+      <rect width="85.92" height="38" fill="#4ddbb9"/>
+      <rect x="85.92" width="630.24" height="38" fill="#ffbe67"/>
+      <rect x="716.16" width="243.84" height="38" fill="#9bb3d5"/>
+    </g>
+    <g font-size="32" font-weight="700">
+      <text x="40" y="215" fill="#4ddbb9">1,790</text>
+      <text x="318" y="215" fill="#ffbe67">13,130</text>
+      <text x="788" y="215" fill="#9bb3d5">5,080</text>
+    </g>
+    <g fill="#eef5fb" font-size="19">
+      <text x="40" y="250">All five fields correct</text>
+      <text x="318" y="250">Correct total, another field wrong</text>
+      <text x="788" y="250">Total wrong or absent</text>
+    </g>
+  </g>
+</svg>

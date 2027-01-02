@@ -1,5 +1,5 @@
 """Compare the newest review-only run of each task with its published results.
-Prints a Markdown report and exits 1 if any accepted count changed (used by the weekly workflow)."""
+Prints a Markdown report and exits 1 if any accepted count changed."""
 import json, sys
 from pathlib import Path
 
